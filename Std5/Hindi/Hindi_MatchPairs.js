@@ -552,3 +552,111 @@ var Std5_Hindi_MatchPairs = {
     }
   ]
 }
+,
+"9": {
+  "chapterName": "પ્રકરણ 9",
+  "chapterTitle": "कैसा शोर (કેસા શોર)",
+  "questionType": "જોડકાં જોડો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે જોડો: <br> (1) आलू <br> (2) बैंगन <br> --- <br> (A) सिर पर ताज <br> (B) सब्जियों का राजा",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A </p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'આલૂ' રાજા છે અને 'બેંગન' (રીંગણ) ના માથે કુદરતી કાંટાનો તાજ હોય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "યોગ્ય જોડકાં બનાવો: <br> (1) करेला <br> (2) मिर्च <br> --- <br> (A) तीखा स्वाद <br> (B) कड़वा स्वाद",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A </p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કરેલા હંમેશા કડવું હોય અને મરચું તીખું લાગે, આ સ્વાદના આધારે યાદ રાખો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "સબ્જી અને તેના ઉપયોગના જોડકાં જોડો: <br> (1) लौकी <br> (2) गाजर <br> --- <br> (A) हलवा <br> (B) रायता",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A </p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાઠ મુજબ દૂધીનું રાયતું અને ગાજરનો હલવો પ્રખ્યાત છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "રંગ અને શાકભાજી જોડો: <br> (1) टमाटर <br> (2) मटर <br> --- <br> (A) हरा रंग <br> (B) लाल रंग",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A </p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ટમેટાં લાલ ચટક અને વટાણા (મટર) લીલા હોય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "હિન્દી અને ગુજરાતી નામ જોડો: <br> (1) फूलगोभी <br> (2) पत्तागोभी <br> --- <br> (A) કોબીજ <br> (B) ફુલેવર",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A </p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ફૂલ = ફુલેવર, પત્તા (પાંદડા) = કોબીજ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "શાકભાજીના પ્રકાર જોડો: <br> (1) शकरकंद <br> (2) भिंडी <br> --- <br> (A) पतली और लंबी <br> (B) मीठा स्वाद",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A </p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શક્કરિયાં ગળ્યા હોય અને ભીંડા પાતળા-લાંબા હોય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "પાઠના પાત્રો જોડો: <br> (1) बिरजू चाचा <br> (2) सब्जियाँ <br> --- <br> (A) नोक-झोंक <br> (B) पेड़ की छाया",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A </p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બિરજુ કાકા ઝાડ નીચે સૂતા હતા અને શાકભાજીઓ અંદરોઅંદર ઝઘડતા હતા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "હિન્દી અને ગુજરાતી નામ જોડો: <br> (1) लौकी <br> (2) अदरक <br> --- <br> (A) આદુ <br> (B) દૂધી",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A </p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: લૌકી એટલે લાંબી દૂધી અને અદરક એટલે આદુ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "વિભાગ 'અ' (શાક) - વિભાગ 'બ' (વિશેષતા): <br> (1) ककड़ी <br> (2) मूली <br> --- <br> (A) सलाद के लिए <br> (B) लंबी और पतली",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A </p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કાકડી પાતળી હોય અને મૂળો કચુંબર (સલાડ) માં વપરાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "જોડકાં જોડો: <br> (1) कचालू <br> (2) बैंगन <br> --- <br> (A) बैंगनी रंग <br> (B) जड़ वाली सब्जी",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A </p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બેંગન = બેંગની (જાંબલી) રંગ, કચાલૂ જમીનમાં થાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "હિન્દી અને ગુજરાતી અર્થ જોડો: <br> (1) भिंडी <br> (2) मटर <br> --- <br> (A) વટાણા <br> (B) ભીંડો",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A </p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભીંડી-ભીંડો (સમાન ઉચ્ચાર), મટર-વટાણા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "સ્વાદ મુજબ જોડકાં: <br> (1) खट्टा <br> (2) तीखा <br> --- <br> (A) मिर्च <br> (B) टमाटर",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A </p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ટમેટું ખાટું-મીઠું હોય અને મરચું તીખું હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "વિભાગ 'અ' (હિન્દી) - વિભાગ 'બ' (ગુજરાતી): <br> (1) शकरकंद <br> (2) ककड़ी <br> --- <br> (A) કાકડી <br> (B) શક્કરિયું",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A </p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સમાન નામો યાદ રાખો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "શબ્દાર્થ જોડો: <br> (1) कोलाहल <br> (2) सम्मान <br> --- <br> (A) आदर <br> (B) शोर",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A </p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાઠનું નામ 'કેસા શોર' છે, શોર એટલે જ કોલાહલ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "શાકભાજીના ગુણધર્મ: <br> (1) करेला <br> (2) आलू <br> --- <br> (A) चाट-चिप्स <br> (B) बुखार में उपयोगी",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A </p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બટેટાની ચિપ્સ ભાવે અને કારેલું દવામાં વપરાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "શાકભાજી ક્યાં થાય છે? <br> (1) लौकी <br> (2) बैंगन <br> --- <br> (A) पौधे पर <br> (B) बेल पर",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A </p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દૂધી વેલા (વેલ) પર થાય, અને રીંગણ છોડ (પૌધે) પર થાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "હિન્દી-ગુજરાતી વિરોધી શબ્દ/અર્થ: <br> (1) दोपहर <br> (2) सुबह <br> --- <br> (A) સવાર <br> (B) બપોર",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A </p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બિરજુ કાકા દોપહર (બપોરે) સૂતા હતા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "શાક અને તેની બનાવટ: <br> (1) टमाटर <br> (2) आलू <br> --- <br> (A) सॉस <br> (B) टिक्की",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - A, (2) - B </p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ટોમેટો સોસ અને આલૂ ટીક્કી (પેટિસ) યાદ રાખો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "શબ્દાર્થ જોડો: <br> (1) सफ़ेद <br> (2) बैंगनी <br> --- <br> (A) જાંબલી <br> (B) સફેદ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A </p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મૂળાનો સફેદ રંગ અને રીંગણનો બેંગની રંગ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "પાઠનો અંત: <br> (1) आँखें खुलना <br> (2) सपना <br> --- <br> (A) सब्जियों की बातें <br> (B) बिरजू चाचा की",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - B, (2) - A </p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બિરજુ કાકાની આંખ ખુલી એટલે ખબર પડી કે બધું સપનું હતું.</p></div>"
+    }
+  ]
+}
