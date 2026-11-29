@@ -826,3 +826,61 @@ var Std5_Hindi_MatchPairs = {
     }
   ]
 }
+,
+"12": {
+  "chapterName": "પ્રકરણ 12",
+  "chapterTitle": "दुमदुमा गाँव के बच्चे (દમદમા ગામના બાળકો)",
+  "questionType": "જોડકાં જોડો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "વિભાગ 'અ' માં પાત્રના નામ છે અને 'બ' માં તેમના દ્વારા બોલાયેલા વાક્યો છે, યોગ્ય રીતે જોડો: <br> (1) બિલ્લૂ <br> (2) રજિયા <br> (3) મહીમા <br><br> વિભાગ 'બ': <br> (અ) 'રોજ બારિશ કૈસે હો સકતી હૈ?' <br> (બ) 'હમ રોઝ પાની કે લિયે પ્રાર્થના કરેંગે.' <br> (ક) 'ક્યોં ન એક બડા-સા ગડ્ડા ખોદેં?'",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (બ), (2) - (ક), (3) - (અ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) </p><p>બિલ્લૂ = પ્રાર્થના (બ-પ્રા), રજિયા = આઈડિયા (મોટો ખાડો), મહીમા = સવાલ (કેવી રીતે?). આટલું યાદ રાખો એટલે જોડી બની જાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "શબ્દ અને તેના અર્થ (હિન્દીમાં) યોગ્ય રીતે જોડો: <br> (1) પ્રાર્થના <br> (2) ઉપાય <br> (3) હમેશા <br><br> વિભાગ 'બ': <br> (અ) તરકીબ <br> (બ) ઉપાસના/વિનતી <br> (ક) હરદમ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (બ), (2) - (અ), (3) - (ક)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) </p><p>પ્રાર્થના એટલે વિનંતી, ઉપાય એટલે તરકીબ અને હમેશા એટલે હરદમ. 'ઉ' થી 'ઉપાય' અને 'ત' થી 'તરકીબ' (UT) યાદ રાખવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "સાધન અને તેનો ઉપયોગ (પાઠના આધારે) જોડો: <br> (1) ફાવડે અને કુદાલી <br> (2) ટોકરિયાં <br> (3) કડાહી <br><br> વિભાગ 'બ': <br> (અ) મિટ્ટી ઢોને કે લિયે <br> (બ) મિટ્ટી નિકાલને કે લિયે <br> (ક) જમીન ખોદને કે લિયે",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (ક), (2) - (અ), (3) - (બ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) </p><p>ખોદવા માટે 'ફાવડા' (પાવડો), માટી લઈ જવા માટે 'ટોકરી' અને તગારું (કડાહી) માટી કાઢવા વપરાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "પર્યાયવાચી શબ્દો (સમાન અર્થ) જોડો: <br> (1) પાની <br> (2) બારિશ <br> (3) તાલાબ <br><br> વિભાગ 'બ': <br> (અ) વર્ષા <br> (બ) સરોવર <br> (ક) જલ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (ક), (2) - (અ), (3) - (બ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) </p><p>પાની એટલે જલ, બારિશ એટલે વર્ષા અને તાલાબ એટલે સરોવર. આ બહુ સરળ પર્યાયવાચી છે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "વિરોધી શબ્દો (વિલોમ શબ્દ) જોડો: <br> (1) કમી <br> (2) બહાર <br> (3) હસના <br><br> વિભાગ 'બ': <br> (અ) અંદર <br> (બ) રોના <br> (ક) અધિકતા",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (ક), (2) - (અ), (3) - (બ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) </p><p>કમી નું ઉલટું વધુ (અધિકતા), બહાર નું અંદર અને હસવું નું રડવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "પાઠના ઘટનાક્રમને યોગ્ય રીતે જોડો: <br> (1) બચ્ચે ખેલના ચાહતે થે <br> (2) બડા સા ગડ્ડા ખોદા <br> (3) બરસાદ કા પાની ભરા <br><br> વિભાગ 'બ': <br> (અ) તાલાબ બન ગયા <br> (બ) પાની કી કમી કે કારણ નહીં ખેલ પાતે થે <br> (ક) તાલાબ કે લિયે",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (બ), (2) - (ક), (3) - (અ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) </p><p>બાળકો રમી શકતા નહોતા -> ખાડો ખોદ્યો -> પાણી ભરાયું એટલે તળાવ બન્યું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "સ્થળ અને તેની વિશેષતા જોડો: <br> (1) દમદમા <br> (2) ખેત <br> (3) તાલાબ <br><br> વિભાગ 'બ': <br> (અ) સિંચાઈ હુઈ <br> (બ) ગામ કા નામ <br> (ક) બચ્ચે તૈરને લગે",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (બ), (2) - (અ), (3) - (ક)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) </p><p>ગામનું નામ 'દમદમા', ખેતરમાં થાય 'સિંચાઈ' અને તળાવમાં છોકરાઓ 'તરે'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "હિન્દી શબ્દોના ગુજરાતી અર્થ જોડો: <br> (1) ગડ્ડા <br> (2) બારિશ <br> (3) કમી <br><br> વિભાગ 'બ': <br> (અ) અછત <br> (બ) ખાડો <br> (ક) વરસાદ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (બ), (2) - (ક), (3) - (અ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) </p><p>'ગ' થી ગડ્ડા અને 'ખ' થી ખાડો (ગ-ખ), બારિશ તો બધાને આવડે જ (વરસાદ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "શબ્દ સમૂહ માટે એક શબ્દ (હિન્દીમાં) જોડો: <br> (1) જિસમેં પાણી ભરા જાતા હૈ <br> (2) જિસસે મિટ્ટી ખોદી જાતી હૈ <br> (3) જો ગામ મેં રહતે હૈં <br><br> વિભાગ 'બ': <br> (અ) ફાવડા <br> (બ) ગ્રામીણ/બચ્ચે <br> (ક) તાલાબ/ગડ્ડા",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (ક), (2) - (અ), (3) - (બ)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) </p><p>પાણી શેમાં ભરાય? તળાવમાં. ખોદાય શેનાથી? ફાવડાથી. ગામમાં કોણ રહે? ગ્રામીણ કે બાળકો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "વાક્ય પૂર્ણ કરો (અને બ ને જોડો): <br> (1) બચ્ચે મિલકર... <br> (2) ખેતોં મેં લહલહાઈ... <br> (3) સબકો મિલા... <br><br> વિભાગ 'બ': <br> (અ) ફસલ <br> (બ) કામ કરને લગે <br> (ક) આનંદ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (બ), (2) - (અ), (3) - (ક)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) </p><p>ખેતરમાં શું લહેરાય? ફસલ (પાક). બાળકોએ શું કર્યું? કામ. છેલ્લે બધાને શું મળ્યું? આનંદ.</p></div>"
+    }
+  ]
+}
