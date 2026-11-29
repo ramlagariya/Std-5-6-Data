@@ -660,3 +660,111 @@ var Std5_Hindi_MatchPairs = {
     }
   ]
 }
+,
+"10": {
+  "chapterName": "પ્રકરણ 10",
+  "chapterTitle": "सीख (कविता)",
+  "questionType": "જોડકાં જોડો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે યોગ્ય રીતે જોડો:<br>વિભાગ 'અ': (1) ફૂલ (2) ભૌંરે<br>વિભાગ 'બ': (ક) ગાના (ખ) હઁસના",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (ખ), (2) - (ક)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ફૂલ હંમેશા 'ખિલે' એટલે કે 'હસે' અને ભમરા હંમેશા ગુંજન એટલે કે 'ગાય'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે યોગ્ય રીતે જોડો:<br>વિભાગ 'અ': (1) તરુ કી ડાલિયાં (2) સૂરજ કી કિરણોં<br>વિભાગ 'બ': (ક) જગાના (ખ) શીશ ઝુકાના",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (ખ), (2) - (ક)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નમેલી ડાળી 'વિનમ્રતા' (શીશ ઝુકાવવું) શીખવે અને સૂરજ સવારે આપણને 'જગાડે'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે યોગ્ય રીતે જોડો:<br>વિભાગ 'અ': (1) દીપક (2) હવામાં કે ઝોંકે<br>વિભાગ 'બ': (ક) કોમલ ભાવ બહાના (ખ) અંધેરા હરના",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (ખ), (2) - (ક)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દીવો અંધારું દૂર કરે અને પવનની લહેર (હવા) મનને કોમળ બનાવે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે યોગ્ય રીતે જોડો:<br>વિભાગ 'અ': (1) દૂધ ઔર પાની (2) લતા ઔર પેડ<br>વિભાગ 'બ': (ક) સબકો ગલે લગાના (ખ) મિલના ઔર મિલાના",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (ખ), (2) - (ક)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દૂધ-પાણી ભેગા થઈ જાય (મિલના) અને વેલ-વૃક્ષ એકબીજાને વીંટળાય (ગલે લગાના).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે યોગ્ય રીતે જોડો:<br>વિભાગ 'અ': (1) મછલી (2) પૃથ્વી<br>વિભાગ 'બ': (ક) સચ્ચી સેવા કરના (ખ) સ્વદેશ કે લિએ મરના",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (ખ), (2) - (ક)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: માછલી પાણી (પોતાના દેશ) વગર મરી જાય અને ધરતી માતા આપણી સેવા કરે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે યોગ્ય રીતે જોડો:<br>વિભાગ 'અ': (1) જલધારા (2) ધુઆઁ<br>વિભાગ 'બ': (ક) ઊંચે હી ચઢના (ખ) જીવન પથ મેં આગે બઢના",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (ખ), (2) - (ક)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વહેતું પાણી આગળ વધવાનું શીખવે અને ધુમાડો હંમેશા આકાશમાં ઊંચે જ જાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે યોગ્ય રીતે જોડો:<br>વિભાગ 'અ': (1) ફૂલોં સે (2) તરુ કી ડાલિયોં સે<br>વિભાગ 'બ': (ક) શીશ ઝુકાના શીખો (ખ) નિત હઁસના શીખો",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (ખ), (2) - (ક)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ફ' થી ફૂલ અને 'હ' થી હસવું; ડાળી નમે એટલે માથું (શીશ) નમાવવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે યોગ્ય રીતે જોડો:<br>વિભાગ 'અ': (1) પૃથ્વી સે (2) જલધારા સે<br>વિભાગ 'બ': (ક) આગે બઢના શીખો (ખ) સેવા કરના શીખો",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (ખ), (2) - (ક)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પૃથ્વી બધાનો ભાર ઉપાડી સેવા કરે છે, પાણીનો પ્રવાહ હંમેશા આગળ વધે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે યોગ્ય રીતે જોડો:<br>વિભાગ 'અ': (1) સૂરજ (2) દીપક<br>વિભાગ 'બ': (ક) પ્રકાશ ફેલાના (ખ) જગાના",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (ખ), (2) - (ક)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સૂર્ય સવારે ઊઠાડે (જગાડે) અને દીવો રાત્રે પ્રકાશ આપે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે યોગ્ય રીતે જોડો:<br>વિભાગ 'અ': (1) લતા (2) ભૌંરે<br>વિભાગ 'બ': (ક) ગાના (ખ) ગલે લગાના",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (ખ), (2) - (ક)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: લતા (વેલ) વૃક્ષને ગળે લાગે, ભમરો ગુંજારવ કરીને ગાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે યોગ્ય રીતે જોડો:<br>વિભાગ 'અ': (1) દૂધ-પાની (2) પવન કે ઝોંકે<br>વિભાગ 'બ': (ક) કોમળ ભાવ (ખ) મેલ-જોલ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (ખ), (2) - (ક)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દૂધ અને પાણી ભળી જાય (મેલ-જોલ), ઠંડો પવન મન કોમળ બનાવે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે યોગ્ય રીતે જોડો:<br>વિભાગ 'અ': (1) મછલી સે (2) સૂરજ કી કિરણોં સે<br>વિભાગ 'બ': (ક) જગાના (ખ) તડપકર મરના",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (ખ), (2) - (ક)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાણીમાંથી નીકળતા માછલી તડપે, સૂર્યના કિરણો આવતા આપણે જાગીએ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે યોગ્ય રીતે જોડો:<br>વિભાગ 'અ': (1) શીશ ઝુકાના (2) કોમલ ભાવ બહાના<br>વિભાગ 'બ': (ક) હવા કે ઝોંકે (ખ) પેડ કી ડાલિયાં",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (ખ), (2) - (ક)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નમ્રતા એટલે ડાળી જેવું વળવું, કોમળતા એટલે પવન જેવું વહેવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે યોગ્ય રીતે જોડો:<br>વિભાગ 'અ': (1) સચ્ચી સેવા (2) ઊંચે ચઢના<br>વિભાગ 'બ': (ક) ધુઆઁ (ખ) પૃથ્વી",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (ખ), (2) - (ક)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ધરતી સદા સેવા કરે, ધુમાડો સદા આકાશ તરફ (ઊંચે) જાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે યોગ્ય રીતે જોડો:<br>વિભાગ 'અ': (1) નિત ગાના (2) નિત હઁસના<br>વિભાગ 'બ': (ક) ફૂલ (ખ) ભૌંરે",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (ખ), (2) - (ક)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગીત ગાનારા ભમરા, હસતા-ખીલતા ફૂલો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે યોગ્ય રીતે જોડો:<br>વિભાગ 'અ': (1) અંધેરા હરના (2) જગના ઔર જગાના<br>વિભાગ 'બ': (ક) સૂરજ (ખ) દીપક",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (ખ), (2) - (ક)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દીવો અંધારું ખાઈ જાય, સૂર્ય પોતે જાગી દુનિયાને જગાડે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે યોગ્ય રીતે જોડો:<br>વિભાગ 'અ': (1) સબકો ગલે લગાના (2) મિલના ઔર મિલાના<br>વિભાગ 'બ': (ક) દૂધ-પાની (ખ) લતા-પેડ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (ખ), (2) - (ક)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: લતા ઝાડને ગળે લાગે, દૂધ અને પાણી એકબીજામાં ભળી જાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે યોગ્ય રીતે જોડો:<br>વિભાગ 'અ': (1) પ્રાણી (2) જલધારા<br>વિભાગ 'બ': (ક) જીવન પથ (ખ) સચ્ચી સેવા",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (ખ), (2) - (ક)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પ્રાણીઓએ સેવા કરવી જોઈએ, જળધારા જીવનના રસ્તે (પથ) આગળ વધે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે યોગ્ય રીતે જોડો:<br>વિભાગ 'અ': (1) સ્વદેશ કે લિએ (2) હરદમ ઊંચે<br>વિભાગ 'બ': (ક) ધુઆઁ (ખ) મછલી",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (ખ), (2) - (ક)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દેશ માટે બલિદાન માછલી જેવું, પ્રગતિ (ઊંચાઈ) ધુમાડા જેવી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે યોગ્ય રીતે જોડો:<br>વિભાગ 'અ': (1) શીખ (2) સૂરજ<br>વિભાગ 'બ': (ક) જગાના (ખ) સીખ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> (1) - (ખ), (2) - (ક)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કવિતાનું નામ 'સીખ' છે અને સૂરજ આપણને જગાડે છે.</p></div>"
+    }
+  ]
+}
