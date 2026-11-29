@@ -768,3 +768,61 @@ var Std5_Hindi_MatchPairs = {
     }
   ]
 }
+,
+"11": {
+  "chapterName": "પ્રકરણ 11",
+  "chapterTitle": "सच्चा बालक",
+  "questionType": "જોડકાં જોડો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે યોગ્ય રીતે જોડો: <br> 1. काफ़िला <br> 2. असरफ़ियाँ <br> 3. सदरी <br> 4. सरदार <br><br> (A) डाकुओं का मुख्य व्यक्ति <br> (B) यात्रियों का समूह <br> (C) सोने के सिक्के <br> (D) छोटा कुरता (जैकेट)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong></p><ul><li>1 - (B) यात्रियों का समूह</li><li>2 - (C) सोने के सिक्के</li><li>3 - (D) छोटा कुरता (जैकेट)</li><li>4 - (A) डाकुओं का मुख्य व्यक्ति</li></ul><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'કાફિલા' એટલે ગ્રુપ (Group), 'અશરફી' એટલે ગોલ્ડ (Gold) અને 'સરદાર' એટલે લીડર (Leader) - આટલું યાદ રાખો એટલે માર્ક પાકો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "વિરોધી શબ્દોના સાચા જોડકાં જોડો: <br> 1. सच <br> 2. नेक <br> 3. प्रसिद्ध <br> 4. आज <br><br> (A) बुरा <br> (B) कल <br> (C) झूठ <br> (D) अप्रसिद्ध",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong></p><ul><li>1 - (C) झूठ</li><li>2 - (A) बुरा</li><li>3 - (D) अप्रसिद्ध</li><li>4 - (B) कल</li></ul><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વિરોધી શબ્દો એટલે ઉલટું વિચારવાનું - સાચું તો ખોટું (सच-झूठ) અને નેક તો બુરા (नेक-बुरा)!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "પાત્ર અને તેની વિશેષતાના જોડકાં જોડો: <br> 1. अब्दुल कादिर <br> 2. माँ <br> 3. डाकू <br> 4. ईश्वर <br><br> (A) लूटमार करने वाला <br> (B) हमेशा साथ रहने वाला <br> (C) सच्चा बालक <br> (D) नेक सीख देने वाली",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong></p><ul><li>1 - (C) सच्चा बालक</li><li>2 - (D) नेक सीख देने वाली</li><li>3 - (A) लूटमार करने वाला</li><li>4 - (B) हमेशा साथ रहने वाला</li></ul><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અબ્દુલ = સાચો (Sacha), માં = શીખ (Sikh) - પાઠના પાત્રોને યાદ રાખવાની બેસ્ટ રીત!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "સમાનાર્થી શબ્દોના જોડકાં જોડો: <br> 1. नेकी <br> 2. रास्ता <br> 3. अम्मी <br> 4. जग <br><br> (A) मार्ग <br> (B) संसार <br> (C) भलाई <br> (D) माँ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong></p><ul><li>1 - (C) भलाई</li><li>2 - (A) मार्ग</li><li>3 - (D) माँ</li><li>4 - (B) संसार</li></ul><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અમ્મી એટલે મમ્મી (Mummy) અને જગ એટલે આખું જગત કે સંસાર (World)!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "મુહાવરા અને અર્થના જોડકાં જોડો: <br> 1. नेक रास्ते पर चलना <br> 2. सिर झुकना <br> 3. हाथ लगना <br> 4. चकित होना <br><br> (A) लज्जित होना <br> (B) हैरान होना <br> (C) सही मार्ग पर चलना <br> (D) मिल जाना / प्राप्त होना",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong></p><ul><li>1 - (C) सही मार्ग पर चलना</li><li>2 - (A) लज्जित होना</li><li>3 - (D) मिल जाना / प्राप्त होना</li><li>4 - (B) हैरान होना</li></ul><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'નેક રસ્તો' એટલે 'સાચો રસ્તો' અને 'માથું નમાવવું' એટલે 'શરમ અનુભવવી'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "પાઠની વિગતોના જોડકાં જોડો: <br> 1. बालक की उम्र <br> 2. असरफ़ियों की संख्या <br> 3. काफ़िला जा रहा था <br> 4. बालक का नाम <br><br> (A) बगदाद <br> (B) नौ वर्ष <br> (C) अब्दुल कादिर <br> (D) चालीस",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong></p><ul><li>1 - (B) नौ वर्ष</li><li>2 - (D) चालीस</li><li>3 - (A) बगदाद</li><li>4 - (C) अब्दुल कादिर</li></ul><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આંકડા યાદ રાખો: 9 વર્ષનો છોકરો અને 40 અશરફીઓ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "હિન્દી અને ગુજરાતી અર્થના જોડકાં જોડો: <br> 1. झूठ <br> 2. सच <br> 3. ईश्वर <br> 4. समाधि <br><br> (A) ભગવાન <br> (B) મજાર / દરગાહ <br> (C) જૂઠું <br> (D) સાચું",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong></p><ul><li>1 - (C) જૂઠું</li><li>2 - (D) સાચું</li><li>3 - (A) ભગવાન</li><li>4 - (B) મજાર / દરગાહ</li></ul><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'સમાધિ' એટલે કોઈ મહાપુરુષની યાદમાં બનાવેલું સ્થાન અથવા મજાર.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "શબ્દસમૂહ માટે એક શબ્દના જોડકાં જોડો: <br> 1. यात्रियों का समूह <br> 2. सोने का सिक्का <br> 3. लूटमार करने वाला <br> 4. अच्छी सीख <br><br> (A) असरफ़ी <br> (B) डाकू <br> (C) काफ़िला <br> (D) नेकी",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong></p><ul><li>1 - (C) काफ़िला</li><li>2 - (A) असरफ़ी</li><li>3 - (B) डाकू</li><li>4 - (D) नेकी</li></ul><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: લૂંટ કરે તે 'ડાકુ' અને સોનું એટલે 'અશરફી' - આ તો એકદમ સહેલું છે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "વસ્તુ અને તેના સ્થાનના જોડકાં જોડો: <br> 1. असरफ़ियाँ <br> 2. काफ़िला <br> 3. डाकू <br> 4. अब्दुल कादिर की समाधि <br><br> (A) बगदाद <br> (B) सदरी के अस्तर में <br> (C) रास्ते में (जंगल) <br> (D) गुफा में (डेरा)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong></p><ul><li>1 - (B) सदरी के अस्तर में</li><li>2 - (C) रास्ते में (जंगल)</li><li>3 - (D) गुफा में (डेरा)</li><li>4 - (A) बगदाद</li></ul><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અશરફી ક્યાં હતી? 'સદરી' માં! સમાધિ ક્યાં છે? 'બગદાદ' માં!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "પર્યાયવાચી શબ્દોના અન્ય જોડકાં જોડો: <br> 1. झुंड <br> 2. स्वर्ण मुद्रा <br> 3. उपदेश <br> 4. सत्य <br><br> (A) सीख <br> (B) सच <br> (C) समूह <br> (D) असरफ़ी",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong></p><ul><li>1 - (C) समूह</li><li>2 - (D) असरफ़ी</li><li>3 - (A) सीख</li><li>4 - (B) सच</li></ul><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'સ્વર્ણ મુદ્રા' હિન્દીમાં 'અશરફી' કહેવાય, આ શબ્દ ખાસ યાદ રાખવો!</p></div>"
+    }
+  ]
+}
