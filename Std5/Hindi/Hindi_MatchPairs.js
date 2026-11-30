@@ -884,3 +884,61 @@ var Std5_Hindi_MatchPairs = {
     }
   ]
 }
+,
+"13": {
+  "chapterName": "પ્રકરણ 13",
+  "chapterTitle": "स्वच्छता (સ્વચ્છતા)",
+  "questionType": "જોડકાં જોડો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે જોડો: \n1. उत्सव \n2. उपहार \n3. मोहल्ला \n4. प्रथम",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong></p><ul><li>1. उत्सव - त्यौहार</li><li>2. उपहार - भेंट</li><li>3. मोहल्ला - गली/शेरी</li><li>4. प्रथम - पहला</li></ul><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શબ્દોના સમાનાર્થી અર્થ યાદ રાખો, જેમ કે 'ગિફ્ટ' એટલે 'ઉપહાર' અને હિન્દીમાં તેને 'ભેટ' કહેવાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "યોગ્ય જોડી બનાવો: \n1. कूड़ा \n2. कूड़ेदान \n3. दुर्गंध \n4. बीमारी",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong></p><ul><li>1. कूड़ा - कचरा</li><li>2. कूड़ेदान - कचरा पात्र</li><li>3. दुर्गंध - बदबू</li><li>4. बीमारी - रोग</li></ul><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'દુર' એટલે ખરાબ અને 'ગંધ' એટલે વાસ, એટલે કે બદબૂ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "પાઠના પાત્રો અને તેમની ક્રિયાઓ જોડો: \n1. अजय \n2. मोहन \n3. अध्यापक \n4. नगर पालिका",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong></p><ul><li>1. अजय - जन्मदिन</li><li>2. मोहन - अजय का मित्र</li><li>3. अध्यापक - बच्चों को सफाई सिखाई</li><li>4. नगर पालिका - शहर की सफाई की जिम्मेदारी</li></ul><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાઠની વાર્તા યાદ કરો; અજયનો બર્થડે હતો અને મોહન તેના ઘરે ગયો હતો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "સાચા વિરોધી શબ્દો જોડો: \n1. स्वच्छता \n2. प्रसन्नता \n3. दोष \n4. बदबू",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong></p><ul><li>1. स्वच्छता - गंदगी</li><li>2. प्रसन्नता - अप्रसन्नता</li><li>3. दोष - गुण</li><li>4. बदबू - खुशबू</li></ul><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'બુ' એટલે ખરાબ (બદબૂ) અને 'ખુશ' એટલે સારી (ખુશબૂ)!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "વસ્તુ અને તેના ઉપયોગને જોડો: \n1. झाड़ू \n2. कूड़ेदान \n3. पानी \n4. फिनाइल",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong></p><ul><li>1. झाड़ू - सफाई करना</li><li>2. कूड़ेदान - कूड़ा डालना</li><li>3. पानी - पीना और धोना</li><li>4. फिनाइल - मक्खियाँ भगाना</li></ul><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાઠમાં કીડી-મકોડા અને માખીઓ દૂર કરવા ફિનાઈલનો ઉલ્લેખ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "વિષયવસ્તુના આધારે જોડો: \n1. कूड़े पर बैठी \n2. कूड़ेदान पर \n3. गंदा पानी \n4. पाठशाला",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong></p><ul><li>1. कूड़े पर बैठी - मक्खियाँ</li><li>2. कूड़ेदान પર - ढक्कन</li><li>3. गंदा पानी - नालियों में</li><li>4. पाठशाला - रविवार की सफाई</li></ul><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: માખી ગંદકી પર બેસે છે, એ યાદ રાખવું!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "શબ્દાર્થની જોડી બનાવો: \n1. प्रतिदिन \n2. सप्ताह \n3. भिनभिनाना \n4. सहायता",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong></p><ul><li>1. प्रतिदिन - हर रोज</li><li>2. सप्ताह - सात दिनों का समूह</li><li>3. भिनभिनाना - मक्खियों की आवाज</li><li>4. सहायता - मदद</li></ul><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'પ્રતિ' એટલે દરેક, 'દિન' એટલે દિવસ. એટલે કે દરરોજ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "વાક્યોના ટુકડા જોડો: \n1. स्वच्छता में ही \n2. गंदगी बहुत से \n3. हम अपनी पाठशाला \n4. अजय की माँ ने",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong></p><ul><li>1. स्वच्छता में ही - ईश्वर का वास है</li><li>2. गंदगी बहुत से - रोगों की जड़ है</li><li>3. हम अपनी पाठशाला - को साफ रखेंगे</li><li>4. अजय की माँ ने - मोहन को पानी पिलाया</li></ul><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'સ્વચ્છતા ત્યાં પ્રભુતા' (ઈશ્વરનો વાસ) - આ સુવિચાર યાદ રાખો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "શબ્દ સમૂહ માટે એક શબ્દ જોડો: \n1. जो सात दिनों का हो \n2. कचरा डालने का पात्र \n3. जो हर रोज होता हो \n4. जन्म का दिन",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong></p><ul><li>1. जो सात दिनों का हो - सप्ताह</li><li>2. कचरा डालने का पात्र - कूड़ेदान</li><li>3. जो हर रोज होता हो - प्रतिदिन</li><li>4. जन्म का दिन - जन्मदिन</li></ul><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સાત (Sapt) પરથી 'સપ્તાહ' શબ્દ બને છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "પર્યાયવાચી શબ્દો જોડો: \n1. दोस्त \n2. पाठशाला \n3. अध्यापक \n4. घर",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong></p><ul><li>1. दोस्त - मित्र</li><li>2. पाठशाला - विद्यालय</li><li>3. अध्यापक - शिक्षक</li><li>4. घर - मकान</li></ul><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મિત્રતા (દોસ્તી) અને વિદ્યાલય (શાળા) - આ તો તમને પાક્કું આવડે જ!</p></div>"
+    }
+  ]
+}
