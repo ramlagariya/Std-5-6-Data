@@ -942,3 +942,61 @@ var Std5_Hindi_MatchPairs = {
     }
   ]
 }
+,
+"14": {
+  "chapterName": "પ્રકરણ 14",
+  "chapterTitle": "हम भारत की शान हैं",
+  "questionType": "જોડકાં જોડો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "વિભાગ 'અ' ને વિભાગ 'બ' સાથે સાચા અર્થ મુજબ જોડો: <br> 1. बगिया <br> 2. शान <br> 3. खुशबू <br> 4. आसमान",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong></p><ul><li>1. बगिया - (બ) बगीचा</li><li>2. शान - (ડ) प्रतिष्ठा/गौरव</li><li>3. खुशबू - (અ) सुगंध</li><li>4. आसमान - (ક) आकाश</li></ul><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'બગિયા' એટલે નાનું 'બગીચું' અને 'ખુશ'બૂ હંમેશા 'સુગંધ' આપે તે રીતે યાદ રાખો. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "વિરોધી શબ્દોના યોગ્ય જોડકાં બનાવો: <br> 1. खुशबू <br> 2. आगे <br> 3. ऊपर <br> 4. बढ़ना",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong></p><ul><li>1. खुशबू - (બ) बदबू</li><li>2. आगे - (અ) पीछे</li><li>3. ऊपर - (ડ) नीचे</li><li>4. बढ़ना - (ક) घटना</li></ul><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ખુશ' નો વિરોધી 'બદ' થાય, એટલે 'ખુશબૂ' સામે 'બદબૂ' જ આવે! (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "કાવ્ય પંક્તિના આધારે યોગ્ય રીતે જોડો: <br> 1. हम इस बगिया के <br> 2. खुशबू फैलाना <br> 3. हम भारत की <br> 4. नन्हें-नन्हें हमें",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong></p><ul><li>1. हम इस बगिया के - (બ) फूल हैं</li><li>2. खुशबू फैलाना - (અ) काम हमारा है</li><li>3. हम भारत की - (ડ) शान हैं</li><li>4. नन्हें-નન્હેં हमें - (ક) न समझो</li></ul><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કવિતાની પહેલી અને બીજી લીટી યાદ રાખો: 'નન્હે નન્હે હમે ન સમઝો' અને 'હમ ભારત કી શાન હૈ'. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "પર્યાયવાચી (સમાન અર્થ) શબ્દોના જોડકાં જોડો: <br> 1. फूल <br> 2. धरती <br> 3. महान <br> 4. गगन",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong></p><ul><li>1. फूल - (બ) पुष्प</li><li>2. धरती - (અ) पृथ्वी</li><li>3. महान - (ડ) बड़ा</li><li>4. गगन - (ક) आकाश</li></ul><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ગગન' અને 'આકાશ' બંને ઊંચા છે, 'ધરતી' અને 'પૃથ્વી' બંને નીચે છે. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "વિશેષતા અને વસ્તુના યોગ્ય જોડકાં જોડો: <br> 1. चमकती <br> 2. महकता <br> 3. ऊँचा <br> 4. प्यारा",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong></p><ul><li>1. चमकती - (બ) धरती</li><li>2. महकता - (અ) फूल</li><li>3. ऊँचा - (ડ) लक्ष्य/आसमान</li><li>4. प्यारा - (ક) देश</li></ul><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ફૂલ હંમેશા 'મહેકે' અને ધરતી 'ચમકે' - પાઠના ભાવ મુજબ યાદ રાખો. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "વચન પરિવર્તનના આધારે જોડો (એકવચન - બહુવચન): <br> 1. बच्चा <br> 2. बगिया <br> 3. फूल <br> 4. तारा",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong></p><ul><li>1. बच्चा - (બ) बच्चे</li><li>2. बगिया - (અ) बगियाँ</li><li>3. फूल - (ડ) फूल (કોઈ ફેરફાર નહીં)</li><li>4. तारा - (ક) तारे</li></ul><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હિન્દીમાં 'फूल'નું બહુવચન 'फूल' જ રહે છે, આ ખાસ યાદ રાખવું! (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "પાત્ર/વસ્તુ અને તેના ગુણ મુજબ જોડો: <br> 1. बच्चे <br> 2. खुशबू <br> 3. आसमान <br> 4. भारत",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong></p><ul><li>1. बच्चे - (બ) देश का भविष्य</li><li>2. खुशबू - (અ) चारों ओर फैलना</li><li>3. आसमान - (ડ) चढ़ते जाना</li><li>4. भारत - (ક) हमारा देश</li></ul><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'બચ્ચે' એટલે 'ભારત કી શાન' અને 'ભવિષ્ય'. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "શબ્દ અને તેની સાચી જોડણી (Spelling) મુજબ જોડો: <br> 1. खुशबू <br> 2. नन्हें <br> 3. महान <br> 4. बगिया",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong></p><ul><li>1. खुशबू - (ક) ખુશબૂ</li><li>2. नन्हें - (ડ) નન્હેં</li><li>3. महान - (અ) મહાન</li><li>4. बगिया - (બ) બગિયા</li></ul><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હિન્દી શબ્દોને ગુજરાતી અર્થ સાથે જોડીને પાકા કરો. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "કવિતાના ક્રમ મુજબ જોડો: <br> 1. फूल हैं हम <br> 2. चमक रही है <br> 3. बढ़ते ही <br> 4. ऊँचे ही",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong></p><ul><li>1. फूल हैं हम - (બ) इस बगिया के</li><li>2. चमक रही है - (અ) सारी धरती</li><li>3. बढ़ते ही - (ડ) जाना है</li><li>4. ऊँचे ही - (ક) उठना है</li></ul><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'બઢતે જાના' અને 'ઊંચે ઉઠના' - આ બે ક્રિયાપદો જોડીમાં યાદ રાખો. (NJ Classes)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "સંબંધિત શબ્દો જોડો: <br> 1. बगीचा <br> 2. आकाश <br> 3. देश <br> 4. धरती",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong></p><ul><li>1. बगीचा - (ક) माली / फूल</li><li>2. आकाश - (અ) तारे / चाँद</li><li>3. देश - (ડ) नागरिक / बच्चे</li><li>4. धरती - (બ) मिट्टी / हरियाली</li></ul><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જે વસ્તુ જ્યાં જોવા મળે તેની સાથે જોડો; બગીચામાં ફૂલ હોય, આકાશમાં તારા. (NJ Classes)</p></div>"
+    }
+  ]
+}
