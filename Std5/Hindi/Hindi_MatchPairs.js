@@ -1000,3 +1000,61 @@ var Std5_Hindi_MatchPairs = {
     }
   ]
 }
+,
+"15": {
+  "chapterName": "પ્રકરણ 15",
+  "chapterTitle": "खरगोश और हाथी (ખરગોશ ઓર હાથી)",
+  "questionType": "જોડકાં જોડો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "યોગ્ય રીતે જોડકાં જોડો: <br> 1. खरगोश <br> 2. हाथी <br> 3. सरोवर <br> --- <br> (A) लंबी सूँड <br> (B) गीली मिट्टी <br> (C) चंद्रमा का प्रतिबिंब",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>1 - (B) खरगोश - गीली मिट्टी <br>2 - (A) हाथी - लंबी सूँड <br>3 - (C) सरोवर - चंद्रमा का प्रतिबिंब</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ખરગોશ' ભીની માટીમાં રહે, 'હાથી' પાસે લાંબી સુંઢ હોય અને 'સરોવર'માં ચાંદાનું પ્રતિબિંબ દેખાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "સમાનાર્થી શબ્દોના જોડકાં જોડો: <br> 1. सरोवर <br> 2. जंगल <br> 3. पहाड़ <br> --- <br> (A) पर्वत <br> (B) तालाब <br> (C) वन",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>1 - (B) सरोवर - तालाब <br>2 - (C) जंगल - वन <br>3 - (A) पहाड़ - पर्वत</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સરોવર એટલે તળાવ, જંગલ એટલે વન અને પહાડ એટલે પર્વત - આ પર્યાય યાદ રાખવા જ પડે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "પાત્ર અને તેની વિશેષતાના જોડકાં જોડો: <br> 1. हाथी का झुंड <br> 2. खरगोशों का परिवार <br> 3. चंदा मामा <br> --- <br> (A) बहुत दुखी था <br> (B) शरारती था <br> (C) आकाश में रहते हैं",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>1 - (B) हाथी का झुंड - शरारती था <br>2 - (A) खरગોશનો પરિવાર - बहुत दुखी था <br>3 - (C) चंदा मामा - आकाश में रहते हैं</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હાથી મસ્તીખોર (શરારતી) હતા, તેથી બિચારા સસલાં દુઃખી થયા અને મામા તો આકાશમાં જ હોય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "વિરોધી શબ્દોના જોડકાં જોડો: <br> 1. बहुत <br> 2. दुखी <br> 3. नज़दीक <br> --- <br> (A) सुखी <br> (B) दूर <br> (C) कम",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>1 - (C) बहुत - कम <br>2 - (A) दुखी - सुखी <br>3 - (B) नज़दीक - दूर</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'બહુત' નું ઊલટું 'કમ', 'દુઃખી' નું 'સુખી' અને 'નજીક' નું 'દૂર'!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "શબ્દો અને તેના અર્થના જોડકાં જોડો: <br> 1. सुराख <br> 2. क्षमा <br> 3. संदेश <br> --- <br> (A) माफ़ी <br> (B) जानकारी <br> (C) छेद",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>1 - (C) सुराख - छेद <br>2 - (A) क्षमा - माफ़ी <br>3 - (B) संदेश - जानकारी</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સુરાખ એટલે કાણું (છેદ), ક્ષમા એટલે માફી અને સંદેશ એટલે કોઈ માહિતી!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "વાર્તાના ઘટનાક્રમ મુજબ જોડો: <br> 1. हाथी पानी में <br> 2. खरगोश बिल में <br> 3. चाँद पानी में <br> --- <br> (A) रहते थे <br> (B) काँप रहा था <br> (C) सूँड से खेल रहे थे",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>1 - (C) हाथी पानी में - सूँड से खेल रहे थे <br>2 - (A) खरगोश बिल में - रहते थे <br>3 - (B) चाँद पानी में - काँप रहा था</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હાથી સુંઢથી રમે, સસલાં દરમાં (બિલ) રહે અને પાણી હલવાથી ચાંદો ધ્રૂજવા (કાંપના) લાગ્યો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "શબ્દ અને તેની જાતિ (લિંગ) જોડો: <br> 1. हाथी <br> 2. हथिनी <br> 3. चाँद <br> --- <br> (A) स्त्रीलिंग <br> (B) पुल्लिंग <br> (C) पुल्लिंग",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>1 - (B) हाथी - पुल्लिंग <br>2 - (A) हथिनी - स्त्रीलिंग <br>3 - (C) चाँद - पुल्लिंग</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હાથી અને ચાંદ 'પુરૂષ' (પુલ્લિંગ) જાતિ છે, અને હથિની 'સ્ત્રી' (સ્ત્રીલિંગ) જાતિ છે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "શબ્દો અને તેની ક્રિયા જોડો: <br> 1. खरगोश <br> 2. हाथी <br> 3. चंद्रमा <br> --- <br> (A) चिंघाड़ना <br> (B) चमकना <br> (C) फुदकना",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>1 - (C) खरगोश - फुदकना <br>2 - (A) हाथी - चिंघाड़ना <br>3 - (B) चंद्रमा - चमकना</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સસલાં કૂદે (ફુદકના), હાથી અવાજ કરે (ચિંગાડના) અને ચંદ્ર હંમેશા ચમકે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "વિરોધી અર્થ જોડો: <br> 1. गीली <br> 2. रात <br> 3. प्रसन्न <br> --- <br> (A) दिन <br> (B) अप्रसन्न <br> (C) सूखी",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>1 - (C) गीली - सूखी <br>2 - (A) रात - दिन <br>3 - (B) प्रसन्न - अप्रसन्न</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભીનું (ગીલી) તો સૂકું, રાત તો દિવસ અને ખુશ (પ્રસન્ન) તો નાખુશ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "શબ્દ સમૂહ માટે એક શબ્દ જોડો: <br> 1. जंगल का राजा <br> 2. जमीन के नीचे का घर <br> 3. जल का स्त्रोत <br> --- <br> (A) सरोवर <br> (B) शेर <br> (C) बिल",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>1 - (B) जंगल का राजा - शेर <br>2 - (C) जमीन के नीचे का घर - बिल <br>3 - (A) जल का स्त्रोत - सरोवर</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જંગલનો રાજા સિંહ, જમીન નીચેનું ઘર એટલે દર (બિલ) અને પાણી મળે તે સરોવર!</p></div>"
+    }
+  ]
+}
