@@ -1058,3 +1058,61 @@ var Std5_Hindi_MatchPairs = {
     }
   ]
 }
+,
+"16": {
+  "chapterName": "પ્રકરણ 16",
+  "chapterTitle": "पहेलियाँ (પહેલિયાં)",
+  "questionType": "જોડકાં જોડો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "વિભાગ A ને વિભાગ B સાથે જોડો: <br> 1. सोने की चीज़ <br> 2. एक नगर में चालीस चोर <br> 3. बिना पंख उड़ जाना <br> 4. पत्थर का बना शरीर",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br> 1. सोने की चीज़ - <b>चारपाई</b> <br> 2. एक नगर में चालीस चोर - <b>माचिस</b> <br> 3. बिना पंખ उड़ जाना - <b>पत्र</b> <br> 4. पत्थर का बना शरीर - <b>पहाड़</b></p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) પહેલીના મુખ્ય શબ્દો પકડો; જેમ કે 'સોનું' એટલે ઊંઘવાની વસ્તુ (ખાટલો/ચારપાઈ) અને 'ચાલીસ ચોર' એટલે દીવાસળીની પેટી!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "શબ્દોના અર્થ મુજબ યોગ્ય જોડકાં બનાવો: <br> 1. पहेली <br> 2. तन <br> 3. जग <br> 4. धरती",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br> 1. पहेली - <b>समस्या/उखाणुं</b> <br> 2. तन - <b>शरीर</b> <br> 3. जग - <b>दुनिया</b> <br> 4. धरती - <b>पृथ्वी</b></p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) હિન્દી સમાનાર્થી શબ્દો પાઠના અંતે આપેલ 'શબ્દાર્થ' માંથી યાદ રાખવા, જે પરીક્ષામાં બેઠાં પૂછાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "વિરોધી શબ્દોના યોગ્ય જોડકાં બનાવો: <br> 1. रात <br> 2. उजाला <br> 3. अपना <br> 4. ऊपर",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br> 1. रात - <b>दिन</b> <br> 2. उजाला - <b>अंधेरा</b> <br> 3. अपना - <b>पराया</b> <br> 4. ऊपर - <b>नीचे</b></p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) પહેલીમાં ઘણીવાર વિરોધાભાસી વાક્યો હોય છે, તે પરથી વિરોધી શબ્દો જલ્દી યાદ રહી જશે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "હિન્દી શબ્દોને ગુજરાતી અર્થ સાથે જોડો: <br> 1. सुनार <br> 2. चारपाई <br> 3. पत्थर <br> 4. शहर",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br> 1. सुनार - <b>સોની</b> <br> 2. चारपाई - <b>ખાટલો</b> <br> 3. पत्थर - <b>પથ્થર</b> <br> 4. शहर - <b>નગર</b></p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) 'સોના' ની વસ્તુ બનાવે તેને 'સોની' (સુનાર) કહેવાય, આ રીતે વ્યવસાયના નામ યાદ રાખો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "સમાનાર્થી શબ્દોની સાચી જોડ બનાવો: <br> 1. जल <br> 2. नभ <br> 3. मेघ <br> 4. पत्थर",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br> 1. जल - <b>पानी</b> <br> 2. नभ - <b>आकाश</b> <br> 3. मेघ - <b>बादल</b> <br> 4. पत्थर - <b>पाषाण</b></p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) પર્યાવરણને લગતા હિન્દી શબ્દો હંમેશા જોડીમાં યાદ રાખવા (જેમ કે જલ-પાની, મેઘ-બાદલ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "વસ્તુ અને તેની વિશેષતા જોડો (પાઠના આધારે): <br> 1. पत्र <br> 2. चारपाई <br> 3. सूरज <br> 4. माचिस",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br> 1. पत्र - <b>बोलता नहीं पर सब कहता है</b> <br> 2. चारपाई - <b>सोने के काम आती है</b> <br> 3. सूरज - <b>दुनिया को प्रकाश देता है</b> <br> 4. माचिस - <b>जिसका मुँह काला होता है</b></p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) પહેલીની પંક્તિઓનું ગુજરાતી મનમાં કરો એટલે આપોઆપ તેની વિશેષતા સમજાઈ જશે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "વચન પરિવર્તન મુજબ યોગ્ય જોડકાં બનાવો: <br> 1. पहेली <br> 2. चोर <br> 3. चीज़ <br> 4. खिड़की",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br> 1. पहेली - <b>पहेलियाँ</b> <br> 2. चोर - <b>चोर (एकवचन-बहुवचन समान)</b> <br> 3. चीज़ - <b>चीज़ें</b> <br> 4. खिड़की - <b>खिड़कियाँ</b></p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) જ્યારે છેલ્લે 'ી' (ઈ-કારાંત) હોય, ત્યારે બહુવચનમાં 'િ' (ઇ) થઈને 'याँ' લાગે છે (જેમ કે પહેલી -> પહેલિયાં).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "વિરોધી અર્થ આપતા શબ્દો જોડો: <br> 1. सुलगना <br> 2. बढ़ना <br> 3. हँसना <br> 4. आना",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br> 1. सुलगना - <b>बुझना</b> <br> 2. बढ़ना - <b>घटना</b> <br> 3. हँसना - <b>रोना</b> <br> 4. आना - <b>जाना</b></p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) ક્રિયાપદના વિરોધી શબ્દો પાઠમાં આવતા ઉદાહરણો પરથી યાદ રાખો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "પાઠમાં આવતા પાત્રો/વસ્તુઓને તેમના કાર્યો સાથે જોડો: <br> 1. सुनार <br> 2. राजा <br> 3. पहरेदार <br> 4. बादल",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br> 1. सुनार - <b>गहने बनाना</b> <br> 2. राजा - <b>महल में रहना</b> <br> 3. पहरेदार - <b>नगर की रक्षा</b> <br> 4. बादल - <b>पानी बरसाना</b></p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) આ પાઠના સંદર્ભમાં 'સુનાર' અને 'નગર' નો ઉલ્લેખ પહેલીઓમાં છે, તે ખાસ યાદ રાખવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "હિન્દી શબ્દોની જોડણી (Spellings) અને અર્થ જોડો: <br> 1. मुहँ <br> 2. पाँव <br> 3. हाथ <br> 4. आँख",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br> 1. मुहँ - <b>મોઢું</b> <br> 2. पाँव - <b>પગ</b> <br> 3. हाथ - <b>હાથ</b> <br> 4. आँख - <b>આંખ</b></p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: (NJ Classes) શરીરના અંગોના નામ ગુજરાતી જેવા જ હોય છે, માત્ર લખવાની રીત (ચંદ્રબિંદુ) અલગ હોય છે.</p></div>"
+    }
+  ]
+}
