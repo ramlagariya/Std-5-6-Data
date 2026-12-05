@@ -813,3 +813,136 @@ var Std5_Hindi_1_Mark = {
     }
   ]
 }
+,
+"6": {
+  "chapterName": "પ્રકરણ 6",
+  "chapterTitle": "हंसी का पिटારા",
+  "questionType": "એક વાક્યમાં ઉત્તર",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "माँ ने बेटे को क्या सुखाने के लिए कहा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> माँ ने बेटे को 'गेहूँ' सुखाने के लिए कहा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મમ્મી ઘરે શું સુકવે? અનાજ, એટલે કે 'ગેહું' (ઘઉં).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "माँ ने बेटे को किससे गेहूँ की रक्षा करने के लिए कहा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> माँ ने बेटे को 'गायों' से गेहूँ की रक्षा करने के लिए कहा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ગ' પરથી ગેહું અને 'ગ' પરથી ગાય - આ જોડી યાદ રાખો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "गेहूँ कौन खा रहा था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> गेहूँ 'गधा' खा रहा था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગાયની જગ્યાએ 'ગધેડો' આવી ગયો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "बेटे ने गधे को क्यों नहीं भगाया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> क्योंकि माँ ने सिर्फ 'गाय' को भगाने के लिए कहा था, गधे को नहीं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: છોકરો બહુ ડાહ્યો હતો, જેટલું કહ્યું એટલું જ કર્યું!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "दो दोस्त किस विषय पर चर्चा कर रहे थे?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> दो दोस्त 'सामान्य ज्ञान' (General Knowledge) के विषय पर चर्चा कर रहे थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મિત્રો હંમેશા GK ની વાતો કરે એવું યાદ રાખવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "दूसरे दोस्त के अनुसार 'हिमालय' क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> दूसरे दोस्त के अनुसार हिमालय एक 'बड़ा उपहार' (Gift) है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હિમાલય = ગિફ્ટ (તમારે ફક્ત મજાક તરીકે યાદ રાખવાનું છે).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "अध्यापक ने छात्र से क्या पूछा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> अध्यापक ने छात्र से 'काल' (Tense) के बारे में पूछा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વ્યાકરણમાં 'સમય' એટલે કે 'કાલ'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "छात्र ने 'कल' का क्या उदाहरण दिया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> छात्र ने कहा कि 'कल स्कूल में छुट्टी है' यह भविष्य काल है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વિદ્યાર્થીઓને હંમેશા 'રજા' જ યાદ આવે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "पति ने पत्नी से चाय में क्या डालने के लिए पूछा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> पति ने पत्नी से चाय में 'चीनी' (शक्कर) डालने के बारे में पूछा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચા કડવી લાગે તો શું નાખવું પડે? ખાંડ (ચીની).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "पत्नी ने पति को चाय के बारे में क्या जवाब दिया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> पत्नी ने कहा कि 'मैं खुद इतनी मीठी हूँ, फिर चीनी की क्या ज़रूरत?'</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પત્નીએ પોતાની જાતને જ ખાંડ (મીઠી) કહી દીધી!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "गधे और गाय वाले चुटकुले से हमें क्या सीख मिलती है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> हमें काम करते समय अपनी बुद्धि का प्रयोग भी करना चाहिए, केवल रटी-रटाई बात नहीं माननी चाहिए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: માત્ર 'પોપટિયું જ્ઞાન' કામ ન લાગે, બુદ્ધિ વાપરવી પડે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "'हंसी का पिटारा' पाठ का मुख्य उद्देश्य क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> इस पाठ का मुख्य उद्देश्य बच्चों को मनोरंजन प्रदान करना और हँसाना है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હસી = મનોરંજન.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "रामु और शामु के बीच किस बात को लेकर बहस हो रही थी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> रामु और शामु के बीच 'मूर्खता' और 'समझदारी' वाले चुटकुलों पर बात हो रही थी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રામુ-શામુ હંમેશા જોક્સની જોડી છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "'पिटारा' शब्द का क्या अर्थ है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 'पिटारा' का अर्थ है - बड़ी टोकरी या संदूक जिसमें बहुत सारी चीज़ें रखी हों।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પિટારો = ખજાનો અથવા પેટી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "जीवन में हँसने का क्या महत्व है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> हँसने से स्वास्थ्य अच्छा रहता है और मन प्रसन्न रहता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: Laughter is the best medicine!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "'गेहूँ' को गुजराती में क्या कहते हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 'गेहूँ' को गुजराती में 'ઘઉં' कहते हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હિન્દીમાં 'ગેહું' - ગુજરાતીમાં 'ઘઉં'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "'मूर्ख' शब्द का विरुद्धार्थी शब्द क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 'मूर्ख' का विरुद्धार्थी शब्द 'बुद्धिमान' या 'समझदार' है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઠોઠ નું વિરોધી ડાહ્યો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "चुटकुलों को पढ़ने से क्या दूर होता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> चुटकुलों को पढ़ने से मानसिक तनाव और थकावट दूर होती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જોક્સ વાંચો = ટેન્શન ભગાવો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "अध्यापक ने छात्र से 'भूतकाल' का उदाहरण माँगा तो उसने क्या कहा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> छात्र ने कहा कि 'कल मैं सो रहा था' यह भूतकाल है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભૂતકાળ એટલે વીતી ગયેલો સમય (ગઈકાલ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "पाठ में आए 'दोस्त' शब्द का पर्यायवाची शब्द लिखिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 'दोस्त' का पर्यायवाची शब्द 'मित्र' या 'सखा' है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દોસ્ત = મિત્ર.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "माँ घर से बाहर जाते समय बेटे को क्या जिम्मेदारी दे गई थी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> माँ बेटे को धूप में सूख रहे गेहूँ का ध्यान रखने की जिम्मेदारी दे गई थी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગેહું સાચવવાની જવાબદારી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "इस पाठ में किस प्रकार की सामग्री दी गई है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> इस पाठ में हास्यपूर्ण चुटकुले (Jokes) दिए गए हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હાશ્ય એટલે જોક્સ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "अध्यापक और छात्र के संवाद में छात्र की किस विशेषता का पता चलता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> छात्र की हाजिरजवाबी और मजाकिया स्वभाव का पता चलता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હાજરજવાબી વિદ્યાર્થી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "'चीनी' शब्द का अर्थ इस पाठ के संदर्भ में क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 'चीनी' का अर्थ शक्कर (Sugar) है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગળી વસ્તુ = ચીની/શક્કર.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "'कल' शब्द के दो अर्थ कौन-कौन से हो सकते हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 'कल' का अर्थ 'बीता हुआ दिन' (Yesterday) और 'आने वाला दिन' (Tomorrow) दोनों होता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગઈકાલ અને આવતીકાલ બંનેને હિન્દીમાં 'કલ' કહેવાય.</p></div>"
+    }
+  ]
+}
