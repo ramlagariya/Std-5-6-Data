@@ -1104,3 +1104,136 @@ var Std5_Hindi_1_Mark = {
     }
   ]
 }
+,
+"8": {
+  "chapterName": "પ્રકરણ 8",
+  "chapterTitle": "भरत-मिलाप (ભરત-મિલાપ)",
+  "questionType": "એક વાક્યમાં ઉત્તર",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "राम को वनवास किसके कहने पर मिला था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> राम को अपने पिता दशरथ और माता कैकेयी के कहने पर वनवास मिला था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: યાદ રાખો - રાજા દશરથનું વચન અને કૈકેયીની જીદ = વનવાસ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "राम के साथ वन में कौन-कौन गए थे?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> राम के साथ वन में सीता और लक्ष्मण गए थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રામ-સીતા-લક્ષ્મણ (RSL) ની જોડી વનમાં ગઈ હતી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "लक्ष्मण ने दूर से किसे आते देखा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> लक्ष्मण ने दूर से बहुत से लोगों को (भरत की सेना के साथ) आते देखा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ધૂળ ઊડતી જોઈ' એટલે લક્ષ્મણને સેનાના આવવાનો આભાસ થયો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "भरत को आते देखकर लक्ष्मण को क्या शंका हुई?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> लक्ष्मण को शंका हुई कि शायद वे लोग लड़ने आ रहे हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: લક્ષ્મણનો સ્વભાવ 'ગુસ્સાવાળો' હતો, એટલે તેમને તરત લડાઈનો વિચાર આવ્યો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "राम ने भरत के बारे में लक्ष्मण को क्या समझाया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> राम ने समझाया कि भरत जैसा भाई कभी बुरा नहीं कर सकता और बिना कारण किसी पर शक करना ठीक नहीं है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રામ એટલે 'ધીરજ' - તેમણે ભરત પર અતૂટ વિશ્વાસ રાખ્યો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "भरत राम के पास पहुँचकर क्या करने लगे?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> भरत राम के चरणों में गिर पड़े और उनसे क्षमा माँगने लगे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પ્રેમ અને આદરની નિશાની = 'ચરણસ્પર્શ'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "भरत राम को लेने वन क्यों आए थे?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> भरत राम को अयोध्या वापस ले जाने के लिए वन आए थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભરતનો હેતુ રામને ગાદી સોંપવાનો (Back to Ayodhya) હતો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "राम ने वापस अयोध्या लौटने से क्यों मना कर दिया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> राम अपने पिता की आज्ञा का पालन करने और वचन निभाने के लिए वन में ही रहना चाहते थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'રઘુકુલ રીત સદા ચલી આઈ, પ્રાણ જાય પર વચન ન જાઈ'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "भरत ने राम से क्या माँगा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> भरत ने राम से उनकी खड़ाऊँ (खड़ाव) माँगी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ખડાઉં (લાકડાના ચંપલ) એ રામની સત્તાનું પ્રતીક હતું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "भरत खड़ाऊँ लेकर क्या करना चाहते थे?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> भरत खड़ाऊँ को सिंहासन पर रखकर राम के प्रतिनिधि के रूप में राज-काज करना चाहते थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ખડાઉં ગાદી પર + ભરત સેવક તરીકે = આદર્શ શાસન.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "भरत ने खड़ाऊँ को कहाँ रखा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> भरत ने खड़ाऊँ को अपने सिर पर उठाया और बाद में अयोध्या के सिंहासन पर रखा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: માથા પર મૂકવું એટલે અત્યંત સન્માન આપવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "इस पाठ से हमें भरत के स्वभाव के बारे में क्या पता चलता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> इस पाठ से पता चलता है कि भरत एक त्यागी, विनम्र और बड़े भाई के प्रति अगाध प्रेम रखने वाले व्यक्ति थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભરત = ભાઈ માટે ગાદીનો 'ત્યાગ' કરનાર.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "राम के अनुसार असली राजा कौन है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> राम के अनुसार उनके पिता दशरथ द्वारा दी गई आज्ञा का पालन करना ही धर्म है, इसलिए अयोध्या का असली अधिकारी राम स्वयं थे लेकिन भरत को उन्होंने सेवा का अवसर दिया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વડીલોની આજ્ઞા પાળવી એ જ સાચું કર્તવ્ય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "वन में राम कहाँ रह रहे थे?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> वन में राम एक कुटिया (झोपड़ी) बनाकर रह रहे थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મહેલ છોડીને 'કુટિયા'માં નિવાસ - સાદગીનો પાઠ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "'खड़ाऊँ' का अर्थ क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 'खड़ाऊँ' का अर्थ है लकड़ी की बनी पादुका (चप्पल)।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ખડાઉં = લાકડાની ચંપલ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "भरत के साथ और कौन-कौन वन में आए थे?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> भरत के साथ शत्रुघ्न, माताएँ, गुरु वशिष्ठ और अयोध्या के नगरजन आए थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આખી અયોધ્યા રામને લેવા વનમાં ઉમટી પડી હતી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "राम ने भरत को गले क्यों लगाया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> भरत का अपने प्रति प्रेम और पश्चाताप देखकर राम भावुक हो गए और उन्होंने भरत को गले लगा लिया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'મિલાપ' એટલે કે બે ભાઈઓનું ભાવુક મિલન.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "भरत-मिलाप दृश्य कहाँ का है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> यह दृश्य चित्रकूट के जंगल का है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: યાદ રાખો 'ચિત્રકૂટ' - જ્યાં રામ અને ભરત મળ્યા હતા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "लक्ष्मण को किस बात का गर्व था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> लक्ष्मण को अपनी शक्ति और धनुष-विद्या पर गर्व था, इसीलिए वे तुरंत लड़ने को तैयार हो गए थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: લક્ષ્મણનું હથિયાર 'ધનુષ' અને તેનો સ્વભાવ 'વીર'.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "राम ने वनवास के दौरान क्या धारण किया था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> राम ने वनवास के दौरान तपस्वियों के वस्त्र और वल्कल धारण किए थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રાજાના વસ્ત્રો છોડીને ઋષિ જેવા કપડાં પહેર્યા હતા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "भरत ने राम को 'अपराधी' किसे कहा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> भरत ने स्वयं को और अपनी माता कैकेयी की बुद्धि को इस स्थिति के लिए अपराधी माना।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભરત પોતાની જાતને રામની તકલીફનું કારણ માનતા હતા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "राम के अनुसार दुखी प्रजा को सुखी करना किसका कर्तव्य है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> राम के अनुसार प्रजा को सुखी करना एक सच्चे राजा का कर्तव्य है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રાજા = પ્રજાનો સેવક.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "भरत ने अंत में राम की कौन सी आज्ञा मानी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> भरत ने अंत में अयोध्या वापस जाकर राज्य सँभालने की राम की आज्ञा मानी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અંતે મોટા ભાઈની વાત જ માનવી પડી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "इस एकांकी/पाठ से हमें क्या सीख मिलती है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> इस पाठ से हमें भाइयों के बीच निस्वार्थ प्रेम और माता-पिता की आज्ञा पालन की सीख मिलती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રામ-ભરતનો પ્રેમ = આદર્શ ભાઈચારો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "भरत ने खड़ाऊँ को सिर पर क्यों रखा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> भरत ने राम के प्रति परम आदर व्यक्त करने के लिए खड़ाऊँ को सिर पर रखा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: માથું એ શરીરનું સૌથી ઊંચું અંગ છે, ત્યાં ખડાઉં રાખવી એટલે રામનો સર્વોચ્ચ આદર.</p></div>"
+    }
+  ]
+}
