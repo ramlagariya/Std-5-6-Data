@@ -2160,3 +2160,161 @@ var Std5_Hindi_1_Mark = {
     }
   ]
 }
+,
+"15": {
+  "chapterName": "પ્રકરણ 15",
+  "chapterTitle": "खरगोश और हाथी (સસલું અને હાથી)",
+  "questionType": "એક વાક્યમાં ઉત્તર",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "सरोवर के किनारे क्या थी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> सरोवर के किनारे नरम मिट्टी थी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'સરોવરની પાળે નરમ માટી' - સરોવર = નરમ માટી (Soft Soil).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "नरम मिट्टी के अंदर क्या थे?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> नरम मिट्टी के अंदर खरगोशों के बिल थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: માટીમાં દર (Bils) હોય અને દરમાં સસલાં (Rabbits) હોય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "हाथियों का झुंड सरोवर पर क्यों आया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> हाथियों का झुंड पानी पीने के लिए सरोवर पर आया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હાથી + સરોવર = પાણી પીવા અને નહાવા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "हाथियों के पैरों के नीचे कौन दब गए?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> हाथियों के पैरों के नीचे कुछ खरगोश दब गए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હાથી ભારે હોય, સસલાં પોચા હોય - એટલે દબાઈ જાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "खरगोशों के सरदार ने अपनी रक्षा के लिए क्या सोचा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> खरगोशों के सरदार ने हाथियों को डराने के लिए एक उपाय सोचा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'સરદાર = સમજદાર' - મુસીબતમાં ઉપાય જ કામ લાગે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "खरगोशों का सरदार हाथियों के पास क्या लेकर गया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> खरगोशों का सरदार कुछ चुने हुए खरगोशों के साथ हाथियों के पास गया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ટીમ વર્ક - એકલો નહીં પણ સાથીઓ સાથે ગયો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "खरगोश ने अपने आपको किसका भांजा बताया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> खरगोश ने अपने आपको चंदा मामा का भांजा बताया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આકાશમાં ચાંદો અને જમીન પર સસલું - ભાણેજ (Nephew) નો સંબંધ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "चंदा मामा के भांजे कहाँ रहते हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> खरगोश के अनुसार, चंदा मामा के भांजे चंदा मामा के साथ ही रहते हैं और कुछ धरती पर आए हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચાંદામાં જે ડાઘ દેખાય તે સસલું છે તેવી કલ્પના.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "रात को सरोवर में क्या दिखाई दे रहा था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> रात को सरोवर में चाँद का प्रतिबिंब दिखाई दे रहा था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રાત્રે પાણીમાં આકાશનો ચાંદો દેખાય (Reflexion).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "चाँद क्यों लहरों के साथ ऊपर-नीचे हो रहा था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> हवा के कारण सरोवर में लहरें उठ रही थीं, इसलिए चाँद का प्रतिबिंब ऊपर-नीचे हो रहा था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પવન + લહેર = પાણીનું હાલવું (Dance of Reflection).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 11",
+      "question": "खरगोश ने हाथियों से क्या कहा कि चंदा मामा क्यों नाराज हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> खरगोश ने कहा कि हाथियों ने उसके भांजों (खरगोशों) को परेशान किया है, इसलिए चंदा मामा नाराज हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભાણેજને હેરાન કરો તો મામા ગુસ્સે થાય જ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 12",
+      "question": "हाथियों के सरदार ने डरकर क्या किया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> हाथियों के सरदार ने अपनी सूँड़ उठाकर चाँद को नमस्कार किया और माफी माँगी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નમસ્કાર + માફી = હાથીની શરણાગતિ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 13",
+      "question": "अंत में हाथियों ने क्या फैसला किया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> अंत में हाथियों ने उस जंगल को छोड़कर दूसरी जगह जाने का फैसला किया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બુદ્ધિ આગળ બળ હારે, હાથી જંગલ છોડી જાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 14",
+      "question": "इस कहानी से हमें क्या सीख मिलती है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> इस कहानी से हमें यह सीख मिलती है कि सूझबूझ और चतुराई से कठिन परिस्थिति का सामना किया जा सकता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શક્તિ કરતાં યુક્તિ ચઢિયાતી!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 15",
+      "question": "हाथियों को पानी में क्या चमकता हुआ दिखाई दिया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> हाथियों को पानी में चमकता हुआ चाँद दिखाई दिया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રાતનો સમય + પાણી = ચમકતો ચાંદો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 16",
+      "question": "हाथियों के झुंड में कैसे हाथी थे?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> हाथियों के झुंड में कुछ शरारती हाथी थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'શરારતી હાથી' જ મુસીબત લાવે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 17",
+      "question": "खरगोश कैसे प्राणी हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> खरगोश कोमल और डरपोक प्राणी होते हैं, लेकिन इस कहानी में वे चतुर दिखाए गए हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દેખાવમાં કોમળ, પણ અક્કલમાં પાવરફુલ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 18",
+      "question": "सरोवर का पानी कैसा था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> सरोवर का पानी स्वच्छ और शीतल था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સરોવર = ચોખ્ખું (Clean) અને ઠંડુ (Cool) પાણી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 19",
+      "question": "हाथी पानी में क्या कर रहे थे?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> हाथी पानी में अपनी सूँड़ से फव्वारे छोड़ रहे थे और खेल रहे थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હાથીની સૂંઢ = કુદરતી ફુવારો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 20",
+      "question": "खरगोशों के बिल कहाँ बने हुए थे?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> खरगोशों के बिल सरोवर के किनारे की नरम मिट्टी में बने हुए थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: લોકેશન યાદ રાખો: કિનારો + નરમ માટી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 21",
+      "question": "खरगोशों के सरदार ने हाथियों के सरदार को कैसे अभिवादन किया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> खरगोशों के सरदार ने हाथियों के सरदार को प्रणाम करके अभिवादन किया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શિષ્ટાચાર - પહેલા 'નમસ્તે' પછી કામની વાત.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 22",
+      "question": "हाथी को किस बात का अहसास हुआ?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> हाथी को अपनी गलती का अहसास हुआ कि उन्होंने खरगोशों को परेशान किया है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચાંદાના ડરથી સાચી વાત સમજાઈ ગઈ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 23",
+      "question": "'प्रतिबिंब' शब्द का क्या अर्थ है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> 'प्रतिबिंब' शब्द का अर्थ परछाई या छाया (Shadow/Reflection) होता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અરીસો કે પાણી = પ્રતિબિંબ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 24",
+      "question": "खरगोश क्यों दुखी थे?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> हाथियों द्वारा उनके घर (बिल) तोड़े जाने और साथियों के दब जाने के कारण खरगोશ दुखी थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઘર તૂટ્યું + જીવ જોખમમાં = દુઃખ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 25",
+      "question": "हाथियों ने सरोवर के पास पहुँचकर क्या किया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> हाथियों ने सरोवर के पास पहुँचकर पानी पिया और फिर उसमें खूब नहाए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ડ્રિંક એન્ડ બાથ (Drink & Bath).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 26",
+      "question": "चंदा मामा खरगोशों से कहाँ मिलने आते हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> खरगोश के अनुसार, चंदा मामा हर रोज सरोवर में उनसे मिलने आते हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચાંદાનું પ્રતિબિંબ = ચાંદાની મુલાકાત.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 27",
+      "question": "हाथियों का स्वभाव इस पाठ में कैसा बताया गया है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> हाथियों का स्वभाव शरारती और शक्ति के नशे में चूर बताया गया है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મોટું શરીર = મોટી મસ્તી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 28",
+      "question": "खरगोशों के सरदार ने ऊँचे स्थान पर बैठकर क्या किया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> खरगोशों के सरदार ने ऊँचे स्थान पर बैठकर हाथियों के आने का इंतज़ार किया और फिर उनसे बात की।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સ્ટેજ પર બેસીને ભાષણ આપવું - પ્રભાવ પાડવા માટે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 29",
+      "question": "जब हाथी आए, तब खरगोश क्या कर रहे थे?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> जब हाथी आए, तब खरगोश अपने बिलों में सो रहे थे या आराम कर रहे थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શાંતિથી રહેતા સસલાં પર આફત આવી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 30",
+      "question": "इस पाठ का मुख्य संदेश क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> इसका मुख्य संदेश है कि निर्बल व्यक्ति भी अपनी बुद्धि से सबल को हरा सकता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બુદ્ધિ એ સૌથી મોટું હથિયાર છે (Mind > Muscle).</p></div>"
+    }
+  ]
+}
