@@ -56,3 +56,52 @@ var Std5_Hindi_2_Marks = {
     }
   ]
 }
+,
+"2": {
+  "chapterName": "પ્રકરણ 2",
+  "chapterTitle": "गिनती (२१ से ५०)",
+  "questionType": "બે ગુણના ટૂંક જવાબી પ્રશ્નો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "નીચે આપેલા હિન્દી અંકોને શબ્દોમાં લખો: (1) २२ (2) ૪૫",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>(1) २२ - बाईस <br>(2) ४५ - पैंतालीस</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ૨૧ થી ૨૮ ની પાછળ 'ઈસ' (ईस) અને ૪૧ થી ૪૮ ની પાછળ 'લીસ' (लीस) લગાડવાથી શબ્દ યાદ રાખવા સરળ બને છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "નીચે આપેલા હિન્દી શબ્દોને અંકોમાં લખો: (1) छब्बीस (2) अड़तीस",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>(1) छब्बीस - २६ <br>(2) अड़तीस - ३८</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'छ' એટલે 6 અને 'अड़' એટલે 8 - આ રીતે એકમના અંક ઓળખીને તમે આખી સંખ્યા (૨૬ અને ૩૮) બનાવી શકો છો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "હિન્દી અંક ૩૦ ની તરત પહેલાની અને તરત પછીની સંખ્યા શબ્દોમાં લખો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>૩૦ ની તરત પહેલા: २९ - उनतीस <br>૩૦ ની તરત પછી: ३१ - इकतीस</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ૨૯, ૩૯, ૪૯ માટે હંમેશા 'उन' (એક ઓછું) શબ્દ વપરાય છે, જે આગલી મોટી સંખ્યા સૂચવે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "હિન્દી શબ્દો 'सैंतीस' અને 'सैंतालीस' ને અંકોમાં દર્શાવો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>(1) सैंतीस - ३७ <br>(2) सैंतालीस - ४७</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બંનેમાં 'સૈંત' (सेंत) એટલે 7 છે. 'તીસ' એટલે ૩૦ ની લાઈન (૩૭) અને 'લીસ' એટલે ૪૦ ની લાઈન (૪૭) એમ યાદ રાખો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "ક્રમ પૂર્ણ કરો: ३१, ______, ३३, ______ (ખાલી જગ્યા અંકો અને શબ્દોમાં ભરો)",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>૩૧ પછી: ३२ (बत्तीस) <br>૩૩ પછી: ३४ (चौंतीस)</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ૩૧ થી ૩૮ સુધીના તમામ શબ્દોમાં પાછળ 'તીસ' શબ્દ કોમન આવે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "હિન્દી અંકો '૪૯' અને '૫૦' ને શબ્દોમાં કેવી રીતે લખાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>૪૯ - उनचास <br>૫૦ - पचास</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: યાદ રાખો, ૫૦ એટલે 'પચાસ' (Pachas) અને ૪૯ એટલે ૫૦ માં એક ઓછો એટલે 'ઉન-ચાસ' (Un-chas).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "શબ્દોમાં લખો: (1) ૨૪ (2) ૪૪",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>(1) ૨૪ - चौबीस <br>(2) ૪૪ - चवालीस</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જ્યારે એકમનો અંક ૪ હોય ત્યારે હિન્દીમાં 'ચૌ' (चौ) અથવા 'ચવા' (चवा) થી શબ્દ શરૂ થાય છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "author": "NJ Classes",
+      "question": "જો 'इक्कीस' એટલે ૨૧ થતું હોય, તો 'इक्तीस' અને 'इकतालीस' એટલે કયા અંકો થાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> <br>इकतीस - ३૧ <br>इकतालीस - ૪૧</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ઇક' (इक) એટલે ૧. પાછળ 'તીસ' હોય તો ૩૦+૧=૩૧ અને 'લીસ' હોય તો ૪૦+૧=૪૧.</p></div>"
+    }
+  ]
+}
