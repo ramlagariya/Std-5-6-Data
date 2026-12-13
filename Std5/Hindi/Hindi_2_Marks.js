@@ -105,3 +105,51 @@ var Std5_Hindi_2_Marks = {
     }
   ]
 }
+,
+"3": {
+  "chapterName": "પ્રકરણ 3",
+  "chapterTitle": "नन्हा मुन्ना राही हूँ (કવિતા)",
+  "questionType": "બે ગુણના ટૂંક જવાબી પ્રશ્નો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "नन्हा मुन्ना राही अपने आपको क्या कहता है और उसका रास्ता कैसा है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> नन्हा मुन्ना राही अपने आपको देश का सिपाही कहता है। वह कहता है कि देश की सेवा के रास्ते पर वह निडर होकर चलेगा और हमेशा आगे ही बढ़ता रहेगा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રાહી = દેશનો સિપાહી અને રસ્તો = હંમેશા 'આગળ' (Forward).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "नन्हा राही धूप में पसीना बहाने के बारे में क्या कहता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> नन्हा राહી कहता है कि वह धूप में कड़ी मेहनत करेगा और पसीना बहाएगा। जहाँ उसका पसीना गिरेगा, वहाँ हरे-भरे खेत लहलहा उठेंगे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પસીનો (મેહનત) = હરિયાળા ખેતર (ખુશહાલી).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "नन्हे राही की मंज़िल क्या है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> नन्हे राही की मंज़िल तब तक नहीं आएगी जब तक वह अपने लक्ष्य को प्राप्त न कर ले। वह बिना रुके अपनी मंज़िल की ओर बढ़ता रहेगा और देश का कल्याण करेगा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'મંઝિલ' એટલે ત્યાં સુધી 'નો રેસ્ટ' જ્યાં સુધી લક્ષ્ય ન મળે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "नन्हा राही तिरंगे झंडे के बारे में क्या प्रतिज्ञा करता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> नन्हा राही यह प्रतिज्ञा करता है कि वह अपने देश के तिरंगे झंडे को कभी नीचे नहीं गिरने देगा और उसे हमेशा ऊँचा रखेगा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: તિરંગો = હંમેશા ઊંચો (સન્માન).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "बड़ा होकर बालक देश के लिए क्या करना चाहता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> बड़ा होकर बालक अपने देश का सहारा बनना चाहता है। वह पूरी दुनिया की आँखों का तारा (प्यारा) बनना चाहता है और सबको प्यार से रहना सिखाना चाहता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મોટો થઈને = દેશનો સહારો + દુનિયાની આંખનો તારો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "नन्हा राही दुनिया को क्या पाठ पढ़ाना चाहता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> नन्हा राही दुनिया को शांति और प्रेम का पाठ पढ़ाना चाहता है। वह चाहता है कि दुनिया में कहीं भी बम या हिंसा न हो और सब मिल-जुलकर रहें।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાઠ = શાંતિ અને પ્રેમ (No Violence).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "नन्हा राही अपने देश को क्या बनाना चाहता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> नन्हा राही अपने देश को 'शांति की नगरी' बनाना चाहता है। वह चाहता है कि उसके देश में चारों तरफ सुख और चैन का माहौल हो।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ભારત દેશ = શાંતિની નગરી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "कविता में 'दाहिने-बाएँ' शब्द का प्रयोग किस लिए किया गया है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> कविता में 'दाहिने-बाएँ' शब्द का प्रयोग मार्च-पास्ट (परेड) के अनुशासन को दिखाने के लिए किया गया है, जैसे एक सच्चा सैनिक कदम से कदम मिलाकर चलता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દાહિને-બાએં = શિસ્તબદ્ધ પરેડ (Discipline).</p></div>"
+    }
+  ]
+}
