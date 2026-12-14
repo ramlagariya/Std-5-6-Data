@@ -153,3 +153,61 @@ var Std5_Hindi_2_Marks = {
     }
   ]
 }
+,
+"4": {
+  "chapterName": "પ્રકરણ 4",
+  "chapterTitle": "सोच अपनी-अपनी",
+  "questionType": "બે ગુણના ટૂંક જવાબી પ્રશ્નો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "सुबह होने पर पक्षी क्या कर रहे हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> सुबह होने पर पक्षी अपने घोंसलों से निकलकर आकाश में उड़ रहे हैं। वे दाना चुगने के लिए निकल पड़े हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પક્ષી = આકાશ (પક્ષીઓ હંમેશા સવારે આકાશમાં ઉડતા જોવા મળે છે).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "चरवाहा क्या कर रहा है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> चरवाहा अपनी गायों को लेकर उन्हें चराने के लिए जंगल की ओर जा रहा है। उसके हाथ में एक बड़ी लाठी है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચરવાહા = ગાય (તેનું કામ ગાયોને ચરાવવાનું છે).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "बगीचे में बच्चे क्या कर रहे हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> बगीचे में बच्चे खेल रहे हैं और रंग-बिरंगी तितलियों के पीछे दौड़ रहे हैं। वे बहुत खुश नजर आ रहे हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બગીચો = રમત અને પતંગિયા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "चित्र में कितने घर और कितने वृक्ष दिखाई दे रहे हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> चित्र में कुल 5 घर दिखाई दे रहे हैं और छोटे-बड़े मिलाकर कई वृक्ष (पेड़) दिखाई दे रहे हैं, जिनमें से मुख्य रूप से नारियल के दो पेड़ स्पष्ट हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચિત્ર ગણતરી: 5 ઘર + નાળિયેરીના ઝાડ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "तितलियाँ कहाँ उड़ रही हैं और क्यों?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> तितलियाँ फूलों के ऊपर उड़ रही हैं। वे फूलों का रस पीने के लिए एक फूल से दूसरे फूल पर जा रही हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પતંગિયા = ફૂલનો રસ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "चरवाहे के हाथ में क्या है? वह उसका क्या उपयोग करता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> चरवाहे के हाथ में एक लंबी लाठी है। वह अपनी गायों को सही दिशा में ले जाने और उनकी रक्षा करने के लिए लाठी का उपयोग करता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: લાઠી = સુરક્ષા અને દિશા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "किसान अपने साथ क्या लेकर खेत पर जा रहा है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> किसान अपने साथ अपने दो बैल और हल लेकर खेती करने के लिए सुबह-सुबह खेत की ओर जा रहा है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કિસાન = હળ અને બળદ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "इस पाठ का नाम 'सोच अपनी-अपनी' क्यों रखा गया होगा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> इस पाठ का नाम 'सोच अपनी-अपनी' इसलिए रखा गया है क्योंकि एक ही चित्र को देखकर हर व्यक्ति अपनी कल्पना और बुद्धि के अनुसार अलग-अलग विचार व्यक्त कर सकता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વિચાર = અલગ-અલગ દ્રષ્ટિકોણ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "गाँव का वातावरण कैसा लग रहा है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> गाँव का वातावरण बहुत ही शांत, सुंदर और प्रदूषण मुक्त लग रहा है। सुबह की ताजी हवा और प्राकृतिक सौंदर्य मन को शांति देता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગામડું = શાંતિ + કુદરત.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "मंदिर कहाँ स्थित है और वहां क्या हो रहा होगा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> मंदिर गाँव के किनारे पहाड़ों के पास स्थित है। सुबह का समय होने के कारण मंदिर में शंख और घंटों की आवाज के साथ आरती हो रही होगी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મંદિર = પહાડ પાસે + આરતી.</p></div>"
+    }
+  ]
+}
