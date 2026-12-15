@@ -211,3 +211,61 @@ var Std5_Hindi_2_Marks = {
     }
   ]
 }
+,
+"5": {
+  "chapterName": "પ્રકરણ 5",
+  "chapterTitle": "जहाँ चाह वहाँ राह",
+  "questionType": "બે ગુણના ટૂંક જવાબી પ્રશ્નો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "इला सचानी के हाथों में क्या समस्या थी और उसका उनके जीवन पर क्या प्रभाव पड़ा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> इला सचानी के हाथ काम नहीं करते थे, वे बचपन से ही अपंग थे। इस कारण वह अपने हाथों से कोई भी काम जैसे लिखना, खाना या खेलना नहीं कर पाती थी। उन्होंने अपने पैरों से काम करना सीखा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: યાદ રાખો: ઈલા = હાથ કામ નહોતા કરતા (અપંગ), પણ પગથી કમાલ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "इला ने अपने पैरों से कौन-कौन से काम करना सीख लिया था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> इला ने अपने पैरों से दाल-भात खाना, दूसरों के बाल बनाना, फर्श बुहारना (सफाई करना), कपड़े धोना, तरकारी काटना और यहाँ तक कि तख्ती पर लिखना भी सीख लिया था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'રોજિંદા કામ' - ખાવાનું, લખવાનું અને સફાઈ - બધું જ પગથી!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "इला को स्कूल में दाखिला लेने में कठिनाई क्यों आई?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> स्कूल प्रशासन को इला की सुरक्षा और उसके काम करने की गति को लेकर चिंता थी। उन्हें लगा कि वह परीक्षा में लिख नहीं पाएगी और अन्य बच्चों के साथ तालमेल नहीं बिठा पाएगी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: શાળાની ચિંતા = સુરક્ષા + લખવાની ધીમી ગતિ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "दसवीं की परीक्षा में इला सफल क्यों नहीं हो पाई?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> इला दसवीं की परीक्षा पास नहीं कर सकी क्योंकि वह परीक्षा में लिखने की गति में पिछड़ गई थी। उसे यह जानकारी नहीं थी कि उसे परीक्षा के लिए अतिरिक्त समय या लिखने के लिए सहायक (writer) मिल सकता था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અસફળતાનું કારણ = સમયની અછત + માહિતીનો અભાવ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "इला की कशीदाकारी (Embroidery) की क्या विशेषता थी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> इला की कशीदाकारी में काठियावाड़ के साथ-साथ लखनऊ और बंगाल की झलक भी देखने को मिलती थी। उन्होंने टांकों में नवीनता दिखाई थी और पारंपरिक डिजाइनों में नए रंग भरे थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'મિશ્રણ' યાદ રાખો: કાઠિયાવાડી + લખનવી + બંગાળી શૈલી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "इला ने कशीदाकारी की प्रेरणा कहाँ से ली?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> इला ने अपनी माँ और दादी को कशीदाकारी करते हुए देखा था। वह उन्हें सुई में रेशम पिरोने से लेकर बेल-बूटें बनाते हुए बड़े ध्यान से देखती थी और वहीं से उसे यह सीखने की प्रेरणा मिली।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પ્રેરણા સ્ત્રોત = મમ્મી અને દાદીનું નિરીક્ષણ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "पाठ के शीर्षक 'जहाँ चाह वहाँ राह' का अर्थ स्पष्ट कीजिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> इस शीर्षक का अर्थ है कि यदि मनुष्य के मन में किसी काम को करने की दृढ़ इच्छाशक्ति (Desire) हो, तो वह कठिन से कठिन परिस्थितियों में भी अपना रास्ता (Way) खोज ही लेता है, जैसे इला ने किया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઈચ્છા હોય ત્યાં રસ્તો મળી જ રહે છે (Will power = Success).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "इला को बचपन में खेल के दौरान किस बात का दुःख होता था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> इला अपने पैरों से गिट्टे खेल लेती थी या गड्ढे खोद लेती थी, लेकिन जब सहेलियाँ 'पकड़म-पकड़ाई' या 'विष-अमृत' खेलती थी, तो वह उनके साथ दौड़ नहीं पाती थी और 'धप्पा' नहीं कर पाती थी, जिसका उसे बहुत दुःख होता था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રમતનું દુઃખ = 'ધપ્પો' (Tag) ન મારી શકવાને કારણે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "इला की हिम्मत को देखकर लोग क्यों हैरान रह जाते थे?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> लोग यह देखकर हैरान रह जाते थे कि एक लड़की जिसके दोनों हाथ काम नहीं करते, वह अपने पैरों के अंगूठों से इतनी बारीकी और खूबसूरती के साथ सुई में धागा पिरोकर कशीदाकारी (Embroidery) कर लेती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: અચરજ = પગના અંગૂઠાથી સોયમાં દોરો પરોવવો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "इस पाठ से हमें क्या संदेश मिलता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> यह पाठ हमें संदेश देता है कि विकलांगता (Disability) शरीर में होती है, मन में नहीं। यदि हम साहसी और आत्मविश्वासी हैं, तो हम अपनी कमियों को भी अपनी ताकत बना सकते हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સંદેશ = આત્મવિશ્વાસ અને સાહસથી બધું જ શક્ય છે.</p></div>"
+    }
+  ]
+}
