@@ -327,3 +327,61 @@ var Std5_Hindi_2_Marks = {
     }
   ]
 }
+,
+"7": {
+  "chapterName": "પ્રકરણ 7",
+  "chapterTitle": "खाना खजाना (चित्रपाठ)",
+  "questionType": "બે ગુણના ટૂંક જવાબી પ્રશ્નો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "माता रसोईघर में क्या कर रही है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> माता रसोईघर में गैस के चूल्हे के पास बैठी है। वह रोटियाँ बेल रही है और उन्हें पका रही है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'માતા + રોટી' - રસોઈમાં માતા હંમેશા રોટલી બનાવતી હોય તેમ યાદ રાખવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "दादी माँ क्या कर रही है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> दादी माँ रसोईघर में एक तरफ बैठकर धार्मिक पुस्तक (किताब) पढ़ रही है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'દાદી + પુસ્તક' - વડીલો હંમેશા જ્ઞાન અથવા ભક્તિનું પુસ્તક વાંચે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "लड़का क्या कर रहा है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> लड़का अपनी माता के पास बैठकर शांति से खाना खा रहा है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'લડકા + ખાના' - ચિત્રમાં બાળક જમવાની ક્રિયા કરી રહ્યો છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "रसोईघर की खिड़की से बाहर क्या दिखाई दे रहा है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> रसोईघर की खिड़की से बाहर नीला आकाश और सफेद बादल दिखाई दे रहे हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ખિડકી = આકાશ' - બારીમાંથી બહાર હંમેશા આકાશ જ દેખાય.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "अलमारी के खानों में कौन-कौन से बर्तन रखे हुए हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> अलमारी के खानों में जार (डिब्बे), गिलास, थालियाँ, कटोरियाँ और चम्मच जैसे बर्तन सलीके से रखे हुए हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'ગિલાસ-થાલી-કટૌરી' - આ રસોડાના મુખ્ય ત્રણ વાસણો છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "टोकरी में कौन-सी सब्जियाँ दिखाई दे रही हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> टोकरी में आलू, बैंगन, गोभी, भिंडी और लौकी जैसी ताजी सब्जियाँ रखी हुई दिखाई दे रही हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'આલુ-બૈંગન' - આ બે સામાન્ય શાકભાજીના નામ યાદ રાખવા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "रसोईघर में कुल कितने चूल्हे हैं और उन पर क्या रखा है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> रसोईघर में एक गैस का चूल्हा है जिसके दो बर्नर हैं। चूल्हे पर एक तरफ तवा और दूसरी तरफ कुकर रखा हुआ है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'તવા અને કુકર' - ગેસ પર હંમેશા આ બે વસ્તુઓ જોવા મળે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "हमें कैसा भोजन करना चाहिए और क्यों?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> हमें हमेशा ताजा और पौष्टिक भोजन करना चाहिए, क्योंकि इससे हमारा शरीर स्वस्थ रहता है और बीमारियाँ नहीं होतीं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'તાજા = સ્વસ્થ' - સારું ખાશો તો જ તબિયત સારી રહેશે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "रसोईघर की साफ-सफाई क्यों जरूरी है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> रसोईघर की सफाई जरूरी है ताकि भोजन में गंदगी न जाए और हम संक्रमण या पेट की बीमारियों से बच सकें।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'સફાઈ = સુરક્ષા' - રસોડું ચોખ્ખું તો જમવાનું ચોખ્ખું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "डिब्बों में क्या-क्या भरा जाता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> रसोईघर के डिब्बों में दालें, चावल, आटा, शक्कर, नमक और विभिन्न प्रकार के मसाले भरे जाते हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'દાળ-ચોખા-મસાલા' - રસોડાના ડબ્બાની આ જ ઓળખ છે.</p></div>"
+    }
+  ]
+}
