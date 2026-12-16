@@ -269,3 +269,61 @@ var Std5_Hindi_2_Marks = {
     }
   ]
 }
+,
+"6": {
+  "chapterName": "પ્રકરણ 6",
+  "chapterTitle": "हँसी का पिटारा",
+  "questionType": "બે ગુણના ટૂંક જવાબી પ્રશ્નો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "माँ ने बेटे को गेहूँ की रखवाली करने के लिए क्यों कहा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> माँ ने बेटे से कहा कि 'देखो, बाहर धूप में गेहूँ सूख रहे हैं, कोई कुत्ता उसे खराब न कर दे, इसलिए तुम ध्यान रखना।'</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'માં + ઘઉં + કુતરો' - બસ આ ત્રણ શબ્દો યાદ રાખશો એટલે જવાબ આવડી જશે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "गधा गेहूँ खा रहा था, फिर भी बेटे ने उसे क्यों नहीं निकाला?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> बेटे ने गधे को इसलिए नहीं निकाला क्योंकि माँ ने केवल 'कुत्ते' से गेहूं बचाने को कहा था, उसने सोचा कि गधे के बारे में तो माँ ने कुछ कहा ही नहीं है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'સૂચનાનું અક્ષરશઃ પાલન' - હાસ્યનું કારણ જ આ અતિશય બુદ્ધિશાળી દીકરો છે!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "मालिक ने नौकर से क्या कहा था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> मालिक ने नौकर से यह कहा था कि 'कोई भी काम करने से पहले मुझसे पूछ लिया करो।'</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'કામ = પૂછવું' - માલિકની આ શરત જ નોકર માટે મુસીબત બની.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "रसोई में बिल्ली को देखकर नौकर ने क्या किया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> रसोई में बिल्ली दूध पी रही थी, लेकिन नौकर उसे भगाने के बजाय मालिक के पास पूछने गया कि 'बिल्ली दूध पी रही है, उसे भगाऊं या नहीं?'</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): નોકરની 'વફાદારી' કરતા તેની 'મૂર્ખતા' અહીં હાસ્ય જન્માવે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "रामू ने श्यामू से गधे के बारे में क्या पूछा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> रामू ने श्यामू से पूछा कि 'क्यों भाई, इस गधे को लेकर कहाँ जा रहे हो?'</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): રામુનો સવાલ સીધો હતો, પણ જવાબમાં ટ્વિસ્ટ છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "श्यामू ने रामू के सवाल का क्या जवाब दिया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> श्यामू ने जवाब दिया कि 'अरे मूर्ख, यह गधा नहीं, कुत्ता है।'</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): શ્યામુએ પોતાની પાસે રહેલા પ્રાણીને ઓળખાવ્યું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "रामू ने श्यामू को निरुत्तर करने के लिए क्या कहा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> रामू ने कहा कि 'मैं कुत्ते से ही पूछ रहा हूँ कि वह इस गधे (श्यामू) को लेकर कहाँ जा रहा है?'</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'રિવર્સ ગિયર' - રામુએ શ્યામુને જ ગધેડો બનાવી દીધો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "हँसी हमारे जीवन में क्यों जरूरी है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> हँसी हमारे जीवन में बहुत जरूरी है क्योंकि यह स्वास्थ्य के लिए अच्छी होती है। हँसने से तनाव दूर होता है और मन प्रसन्न रहता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'હસવું = તંદુરસ્તી' - આ સમીકરણ ક્યારેય ન ભૂલતા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "'हँसी का पिटारा' पाठ से हमें क्या सीख मिलती है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> इस पाठ से हमें यह सीख मिलती है कि जीवन के तनावपूर्ण क्षणों में भी हमें हँसना और खुश रहना चाहिए। हाजिरजवाबी और विनोदवृत्ति जीवन को सरल बनाती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): 'ખુશ રહો, હસતા રહો' - આ જ જીવનનો સાચો મંત્ર છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "दो दोस्तों के बीच हुई बातचीत का कोई एक चुटकुला संक्षेप में लिखिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> पहला दोस्त: 'मेरे पास बहुत पैसा है, घर है, गाड़ी है, तुम्हारे पास क्या है?'<br>दूसरा दोस्त: 'मेरे पास सिर्फ एक छोटा-सा दिमाग है, जो यह सब बातें भूलने में मदद करता है!'</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક (NJ Classes): પાઠના આધારે કોઈપણ એક 'ચુટકુલા' ના મુખ્ય પાત્રો યાદ રાખી લો.</p></div>"
+    }
+  ]
+}
