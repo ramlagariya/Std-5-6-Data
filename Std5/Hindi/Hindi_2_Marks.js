@@ -491,3 +491,61 @@ var Std5_Hindi_2_Marks = {
     }
   ]
 }
+,
+"10": {
+  "chapterName": "પ્રકરણ 10",
+  "chapterTitle": "सीखो (કવિતા)",
+  "questionType": "બે ગુણના ટૂંક જવાબી પ્રશ્નો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "फूलों और भौंरों से हमें क्या सीख मिलती है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> फूलों से हमें हमेशा हँसते रहने की और भौंरों से हमें हमेशा गाते रहने की सीख मिलती है। जीवन में चाहे कैसी भी परिस्थिति आए, हमें प्रसन्न रहना चाहिए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ફૂલ = હસવું (Smile) અને ભમરો = ગાવું (Song). મુશ્કેલીમાં પણ મસ્ત રહેવું!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "सूरज की किरणें और जगना-जगाना - इस पंक्ति का भाव स्पष्ट कीजिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> सूरज की किरणें हमें यह सिखाती हैं कि हमें स्वयं समय पर जागना चाहिए और दूसरों को भी ज्ञान तथा स्फूर्ति से जगाना चाहिए। यानी आलस्य त्याग कर सक्रिय बनना चाहिए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સૂરજ એટલે 'Wake up call'. પોતે જાગો અને દુનિયાને જગાડો!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "पेड़ की झुकी डालियों से हमें क्या सीखना चाहिए?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> पेड़ की झुकी हुई डालियाँ हमें विनम्रता का पाठ पढ़ाती हैं। वे हमें सिखाती हैं कि ज्ञान या शक्ति मिलने पर हमें अभिमानी नहीं होना चाहिए, बल्कि शीश झुकाकर सबके प्रति विनम्र रहना चाहिए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઝુકેલી ડાળી = નમ્રતા (Humility). જેટલા સફળ બનો, એટલા વધુ નમ્ર બનો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "दूध और पानी से हमें क्या सीख मिलती है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> दूध और पानी हमें आपस में मिल-जुलकर रहने की सीख देते हैं। जिस तरह दूध और पानी मिलकर एक हो जाते हैं, वैसे ही हमें भी भेदभाव मिटाकर एक-दूसरे के साथ घुल-मिलकर रहना चाहिए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મિક્સર ટ્રીક - દૂધ + પાણી = એકતા (Unity). ભેદભાવ ભૂલી એક બનો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "धुएँ से हमें क्या सीख मिलती है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> धुआँ हमेशा आकाश की ओर ऊपर ही उठता है। इससे हमें यह सीख मिलती है कि हमें जीवन में हमेशा उन्नति और प्रगति के मार्ग पर ऊपर ही चढ़ना चाहिए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ધુમાડો = High Altitude. હંમેશા પ્રગતિના શિખરો સર કરો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "जलधारा हमें जीवन के बारे में क्या सिखाती है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> जलधारा हमें जीवन-पथ पर निरंतर आगे बढ़ते रहने की सीख देती है। वह सिखाती है कि बाधाएँ आने पर भी हमें रुकना नहीं चाहिए और अपने लक्ष्य की ओर बढ़ते रहना चाहिए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વહેતું પાણી = સતત મહેનત. ક્યારેય અટકવું નહીં, બસ ચાલતા રહેવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "पृथ्वी से हमें क्या महत्वपूर्ण सीख मिलती है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> पृथ्वी हमें प्राणियों की सच्ची सेवा करने की सीख देती है। जिस तरह पृथ्वी बिना किसी स्वार्थ के सभी जीवों का बोझ उठाती है और उनकी रक्षा करती है, वैसे ही हमें भी सबकी सेवा करनी चाहिए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પૃથ્વી = નિઃસ્વાર્થ સેવા (Service). ધરતી માતાની જેમ પરોપકારી બનો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "दीपक हमें अँधेरे के विषय में क्या सिखाता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> दीपक हमें यह सिखाता है कि हमें अपनी शक्ति के अनुसार अज्ञान और बुराई के अँधेरे को दूर करना चाहिए और संसार में ज्ञान का प्रकाश फैलाना चाहिए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દીવો = જ્ઞાન. અજ્ઞાનતાના અંધકારને જ્ઞાનથી દૂર કરો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "सतपुरुषों के जीवन से हमें क्या प्रेरणा लेनी चाहिए?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> सतपुरुषों के जीवन से हमें अपने चरित्र को उत्तम बनाने की प्रेरणा लेनी चाहिए। हमें उनके आदर्शों पर चलकर अपने जीवन का निर्माण करना चाहिए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આદર્શ વ્યક્તિ = બેસ્ટ કેરેક્ટર (Good Character).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "प्रकृति के विभिन्न तत्वों से सीखना क्यों आवश्यक है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> प्रकृति हमारी सबसे बड़ी शिक्षक है। प्रकृति के तत्व हमें निस्वार्थ भाव, अनुशासन, धैर्य और परोपकार सिखाते हैं, जो एक श्रेष्ठ मनुष्य बनने के लिए बहुत आवश्यक हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નેચર = બેસ્ટ ટીચર. કુદરત પાસેથી શીખનાર હંમેશા સુખી થાય છે.</p></div>"
+    }
+  ]
+}
