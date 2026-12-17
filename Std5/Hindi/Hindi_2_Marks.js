@@ -549,3 +549,61 @@ var Std5_Hindi_2_Marks = {
     }
   ]
 }
+,
+"11": {
+  "chapterName": "પ્રકરણ 11",
+  "chapterTitle": "चावल की रोटियाँ (ચાવલ કી રોટિયાં)",
+  "questionType": "બે ગુણના ટૂંક જવાબી પ્રશ્નો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "कोको ने चावल की रोटियों को अपने दोस्तों से छिपाकर क्यों रखा था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> कोको को चावल की रोटियाँ बहुत पसंद थीं। उसे लगा कि यदि वह अपने दोस्तों को रोटियों के बारे में बताएगा, तो उसे रोटियाँ बाँटनी पड़ेंगी और वह पेट भरकर रोटियाँ नहीं खा पाएगा। इसलिए उसने रोटियाँ छिपा दी थीं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કોકો + લાલચ = રોટલી છુપાવી (એકલો ખાવા માટે).</p></div>"
+    },
+    {
+      "question": "नाटक 'चावल की रोटियाँ' में कौन-कौन से मुख्य पात्र हैं?",
+      "questionNumber": "પ્રશ્ન 2",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> इस नाटक के मुख्य पात्र कोको (एक 8 साल का बर्मी लड़का), नीनी, मी-मी, तिनसू और दुकानदार उ बा तुन हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કો-ની-મી-તી-ઉ (કોકો, નીની, મી-મી, તિનસૂ, ઉ બા તુન) - આ પાંચ નામ યાદ રાખો.</p></div>"
+    },
+    {
+      "question": "नीनी कोको के घर क्यों आया था?",
+      "questionNumber": "પ્રશ્ન 3",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> नीनी कोको के घर रेडियो पर परीक्षा संबंधी महत्वपूर्ण सूचना सुनने के लिए आया था, क्योंकि उसके घर का रेडियो खराब हो गया था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નીની = રેડિયો (પરીક્ષાની ખબર સાંભળવા આવ્યો હતો).</p></div>"
+    },
+    {
+      "question": "कोको ने अपनी रोटियों को कहाँ-कहाँ छिपाने की कोशिश की?",
+      "questionNumber": "પ્રશ્ન 4",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> कोको ने रोटियों को सबसे पहले रेडियो के पीछे छिपाया था और बाद में जब मी-મી आई, तो उसने उन रोटियों को गुलाबी फूलदान के अंदर छिपा दिया था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: છુપાવવાની જગ્યા = રેડિયો + ફૂલદાન (પિંક કલરનું).</p></div>"
+    },
+    {
+      "question": "कोको के पेट में 'गुड़गुड़' की आवाज क्यों हो रही थी और उसने इसका क्या बहाना बनाया?",
+      "questionNumber": "પ્રશ્ન 5",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> कोको बहुत भूखा था, इसलिए उसके पेट में गुड़गुड़ हो रही थी। जब दोस्तों ने पूछा, तो उसने बहाना बनाया कि उसके घर में एक 'चूहा' घुस आया है जो यह आवाज कर रहा है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પેટમાં ભૂખ = ઉંદરનું બહાનું (લૂચ્ચો કોકો).</p></div>"
+    },
+    {
+      "question": "तिनसू अपने साथ क्या लाया था और कोको उसे क्यों नहीं खा सका?",
+      "questionNumber": "પ્રશ્ન 6",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> तिनसू अपने साथ गेंदे के फूलों का गुच्छा लाया था। कोको उसे इसलिए नहीं खा सका क्योंकि उसने पहले ही झूठ बोल दिया था कि उसका पेट भरा हुआ है और वह कुछ नहीं खा सकता।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જૂઠું બોલ્યો તો પસ્તાયો (ભૂખ હોવા છતાં ખાઈ ન શક્યો).</p></div>"
+    },
+    {
+      "question": "दुकानदार उ बा तुन कोको के घर क्यों आया था?",
+      "questionNumber": "પ્રશ્ન 7",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> उ बा तुन कोको की माँ द्वारा माँगा गया 'नीला फूलदान' देने आया था और पुराना 'गुलाबी फूलदान' बदलने के लिए आया था।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઉ બા તુન = બ્લૂ ફૂલદાન આપવા + પિંક ફૂલદાન લેવા.</p></div>"
+    },
+    {
+      "question": "कोको की चावल की रोटियाँ अंत में किसके पास चली गईं?",
+      "questionNumber": "પ્રશ્ન 8",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> कोको की रोटियाँ गुलाबी फूलदान के अंदर थीं। दुकानदार उ बा तुन उस गुलाबी फूलदान को अपने साथ दुकान पर ले गया, इस प्रकार रोटियाँ उ बा तुन के पास चली गईं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રોટલી ગઈ ફૂલદાનમાં અને ફૂલદાન ગયું દુકાનદારે!</p></div>"
+    },
+    {
+      "question": "इस नाटक से हमें क्या सीख मिलती है?",
+      "questionNumber": "પ્રશ્ન 9",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> इस नाटक से हमें यह सीख मिलती है कि एक झूठ को छिपाने के लिए सौ झूठ बोलने पड़ते हैं और अंत में हमें नुकसान ही उठाना पड़ता है। हमें लालच नहीं करना चाहिए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એક જૂઠ + સો જૂઠ = ભારે નુકસાન.</p></div>"
+    },
+    {
+      "question": "मी-मी कोको के घर क्या लेकर आई थी?",
+      "questionNumber": "પ્રશ્ન 10",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> मी-मी कोको के घर केले के पापड़ लेकर आई थी। वह चाहती थी कि वह और कोको मिलकर चाय के साथ पापड़ खाएँ।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મી-મી = કેળાના પાપડ.</p></div>"
+    }
+  ]
+}
