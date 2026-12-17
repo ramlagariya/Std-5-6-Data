@@ -433,3 +433,61 @@ var Std5_Hindi_2_Marks = {
     }
   ]
 }
+,
+"9": {
+  "chapterName": "પ્રકરણ 9",
+  "chapterTitle": "कैसा शोर (કેવો શોરબકોર)",
+  "questionType": "બે ગુણના ટૂંક જવાબી પ્રશ્નો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "બિરજુ ચાચા કહાં આરામ કર રહે થે? વહ કબ જાગે?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બિરજુ ચાચા અપને ખેત મેં એક પેડ કી છાયા મેં આરામ કર રહે થે. જબ ઉનકી નીંદ પૂરી હુઈ ઓર વહ જાગે, તબ સબ સબ્જિયાં આપસ મેં તૂ-તૂ મૈં-મૈં કર રહી થીં.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બિરજુ ચાચા + પેડ કી છાયા = આરામ. (બપોરના સમયે ખેતરમાં ઝાડ નીચે સૂતા હતા)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "આલૂ (બટાકા) કો સબ સબ્જિઓં કા 'સરતાજ' ક્યોં કહા જાતા હૈ?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> આલૂ કો સબ સબ્જિઓં કા સરતાજ કહા જાતા હૈ ક્યોંકિ વહ હર સબ્જી કે સાથ મિલકર સ્વાદિષ્ટ વ્યંજન બનાતા હૈ. ચાહે વો ચાટ હો, ચિપ્સ હો યા સબ્જી, બચ્ચોં ઓર બૂઢોં સબકો આલૂ બહુત પસંદ હૈ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આલૂ = સબકા દોસ્ત. જે બધા સાથે ભળી જાય તે જ 'સરતાજ' (રાજા).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "હલવા બનાને કે લિયે કૌન-સી સબ્જિઓં કા ઉપયોગ હોતા હૈ?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> પાઠ કે અનુસાર, હલવા બનાને કે લિયે મુખ્ય રૂપ સે 'લૌકી' (દૂધી) ઔર 'ગાજર' કા ઉપયોગ કિયા જાતા હૈ. યે દોનોં હી સબ્જિયાં મીઠી હોતી હૈં ઔર સેહત કે લિયે અચ્છી હોતી હૈં.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: લાલ (ગાજર) + હરી (લૌકી) = સ્વાદિષ્ટ હલવા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "કરેલે ને અપને બારે મેં ક્યા બતાયા?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કરેલે ને કહા કી સિર્ફ રૂપ-રંગ હી કાફી નહીં હૈ. લોગ મુઝે મેરે ગુણોં કે લિયે પસંદ કરતે હૈં. કરેલા બુખાર ઔર અન્ય બીમારીઓં કો દૂર કરને કે લિયે ઔષધિ (દવા) કે રૂપ મેં ઉપયોગી હૈ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કડવા કરેલા = બીમારી ભગાએ. (સ્વાદ કડવો પણ ગુણ મીઠા!)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "કચુંબર (સલાડ) મેં કૌન-કૌન સી સબ્જિયાં હોતી હૈં?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> કચુંબર મેં ટમાટર, મૂલી, ગાજર, બંધગોભી ઔર કકડી જેસી સબ્જિઓં કા ઉપયોગ હોતા હૈ. યે સબ્જિયાં કચ્ચી ભી ખાઈ જા સકતી હૈં ઔર ખાને કી શાન બઢાતી હૈં.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કાચું ખાઈ શકાય તે બધું જ કચુંબર (Salad).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "બૈંગન ને સબ સબ્જિઓં કો શાંત કરને કે લિયે ક્યા સલાહ દી?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> બૈંગન ને કહા કી આપ સબ અપને-અપને સ્થાન પર સહી હૈં ઔર સબકી અપની અહમિયત હૈ. હમેં મિલજુલ કર રહેના ચાહિયે, ક્યોંકિ મિલજુલ કર રહેને મેં હી હમારી ભલાઈ હૈ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બૈંગન કા મુકુટ = રાજા કી સીખ. (એકતામાં બળ છે)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "મિરચી (મરચું) ને સબ્જિઓં કે બીચ મેં આકર ક્યા કહા?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> મિરચી ને સબકો ચૂપ કરાતે હુએ કહા કી મેરે બિના સભી સબ્જિયાં ફીકી હૈં. અગર મેં સબ્જી મેં ન હોઉં, તો ખાને મેં કોઈ સ્વાદ નહીં આતા. મેં ભોજન મેં ચટપટાપન લાતી હૂં.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: મિરચી = સ્વાદ કા તડકા. (તીખું પણ જરૂરી)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "પાઠ કે અંત મેં સબ સબ્જિયાં કહાં ગાયબ હો ગઈં?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> જબ બિરજુ ચાચા અપની નીંદ સે જાગે ઔર સબ્જિઓં કે પાસ આયે, તબ સબ સબ્જિયાં ડરકર ભાગ ગઈં. આલૂ મિટ્ટી કે અંદર, લૌકી-કકડી બેલોં પર ઔર મિરચી પૌધે કી ટહનિયોં મેં છિપ ગઈં.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચાચા જાગે = સબ્જી ભાગે. (બધી શાકભાજી પોતાના અસલી સ્થાને છુપાઈ ગઈ)</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "શક્કરકંદ ઔર રતાલૂ કે બારે મેં ક્યા બતાયા ગયા હૈ?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> શક્કરકંદ ને કહા કી વહ આલૂ કા મિત્ર હૈ ઔર ઉસે ભી લોગ બહુત પસંદ કરતે હૈં. રતાલૂ ભી જમીન કે અંદર હોતા હૈ ઔર આલૂ કી તરહ હી સબકે સાથ ઘુલ-મિલ જાતા હૈ.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: આલૂ + શક્કરકંદ = જમીન કે અંદર વાલે દોસ્ત.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "ફૂલગોભી ઔર ભિંડી કા ઉપયોગ કિન ખાને કી ચીજોં મેં હોતા હૈ?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> ફૂલગોભી કા ઉપયોગ સબ્જી કે સાથ-સાથ રાયતે ઓર કચુંબર મેં ભી હોતા હૈ. ભિંડી અપની કોમલતા ઔર સ્વાદ કે લિયે પ્રસિદ્ધ હૈ, જીસે લોગ ફ્રાય કરકે યા મસાલેદાર સબ્જી કે રૂપ મેં ખાતે હૈં.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગોભી = રાયતા/સલાડ, ભિંડી = સ્વાદિષ્ટ/કોમલ.</p></div>"
+    }
+  ]
+}
