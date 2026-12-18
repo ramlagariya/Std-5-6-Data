@@ -607,3 +607,61 @@ var Std5_Hindi_2_Marks = {
     }
   ]
 }
+,
+"12": {
+  "chapterName": "પ્રકરણ 12",
+  "chapterTitle": "दुमदुमा गाँव के बच्चे",
+  "questionType": "બે ગુણના ટૂંક જવાબી પ્રશ્નો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "दुमदुमा गाँव में मुख्य समस्या क्या थी और उसका बच्चों पर क्या असर होता था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> दुमदुमा गाँव में हमेशा पानी की कमी रहती थी। खेतों में पानी नहीं मिलता था। इस समस्या के कारण बच्चे पानी में खेल नहीं पाते थे और न ही तैर पाते थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: દુમદુમા ગામ = પાણીની અછત + બાળકોની રમત બંધ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "पानी की कमी दूर करने के लिए बिल्लू ने क्या सुझाव दिया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> बिल्लू ने सुझाव दिया कि हमें एक बहुत बड़ा गड्ढा खोदना चाहिए। यदि हम एक बड़ा गड्ढा खोदेंगे, तो उसमें बरसात का बहुत सारा पानी भर जाएगा और हमारी समस्या हल हो जाएगी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બિલ્લુની ટ્રીક = મોટો ખાડો (તળાવ) + વરસાદી પાણીનો સંગ્રહ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "रजिया ने प्रार्थना के बारे में क्या कहा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> रजिया ने कहा कि हम कब तक पानी के लिए भगवान से प्रार्थना करते रहेंगे? हमें खुद ही कुछ करना चाहिए ताकि पानी की समस्या का स्थायी समाधान मिल सके।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રઝિયા = માત્ર પ્રાર્થના નહિ, પણ પ્રયત્ન જરૂરી છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "बच्चे गड्ढा खोदने के लिए कौन-कौन से साधन लाए?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> बच्चे गड्ढा खोदने के लिए अपने-अपने घरों से फावड़े, कुदाली, तसले और कड़ाही लेकर आए। इन साधनों की मदद से उन्होंने जमीन खोदना शुरू किया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સાધનો = ફાવડા, કુદાલ, તસલે, કડાહી (ખેતીના ઓજારો).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "गाँव वालों ने बच्चों की मदद किस प्रकार की?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> जब गाँव वालों ने बच्चों को उत्साह के साथ काम करते देखा, तो वे भी बच्चों की मदद के लिए आगे आए। बड़ों और बच्चों ने मिलकर कड़ी मेहनत की और एक बहुत बड़ा तालाब तैयार किया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બાળકોનો ઉત્સાહ + વડીલોનો સાથ = ભવ્ય તળાવ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "तालाब बनने से दुमदुमा गाँव को क्या लाभ हुआ?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> तालाब में बरसात का पानी भरने से खेतों की सिंचाई हुई। खेतों में धान और सब्जियाँ लहलहाने लगीं। गाँव के लोग खुश हो गए और बच्चे पानी में खूब नहाए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: તળાવ = ખેતીમાં સિંચાઈ + ડાંગર/શાકભાજી + ખુશહાલી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "'दुमदुमा गाँव के बच्चे' कहानी से हमें क्या सीख मिलती है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> इस कहानी से हमें यह सीख मिलती है कि एकता और कठिन परिश्रम से किसी भी बड़ी समस्या को दूर किया जा सकता है। बच्चों की छोटी सी पहल भी समाज में बड़ा बदलाव ला सकती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: એકતા + મહેનત = સફળતા (બાળકો પણ ફેરફાર લાવી શકે).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "बच्चे मिट्टी ढोने के लिए किसका उपयोग कर रहे थे?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> बच्चे जमीन खोदकर मिट्टी बाहर निकालने और उसे दूर फेंकने के लिए 'तसले' और 'कड़ाही' का उपयोग कर रहे थे। वे एक-दूसरे की मदद से मिट्टी बाहर निकाल रहे थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: માટી કાઢવા માટે = તસલે અને કડાહી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "बारिश होने पर तालाब का दृश्य कैसा था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> जब खूब बारिश हुई, तो बच्चों द्वारा खोदा गया बड़ा गड्ढा पानी से लबालब भर गया। चारों तरफ पानी ही पानी दिखने लगा और पूरा गाँव खुशियों से भर गया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: વરસાદ + મોટો ખાડો = લબાલબ ભરેલું સુંદર તળાવ.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "बच्चों ने तालाब बनाने का निर्णय क्यों लिया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> बच्चे पानी की कमी से परेशान थे। वे न तो खेल सकते थे और न ही गाँव का विकास हो रहा था। इस समस्या को जड़ से खत्म करने के लिए उन्होंने खुद की मेहनत से तालाब बनाने का निर्णय लिया।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સમસ્યાથી છુટકારો મેળવવા માટે બાળકોએ જાતે તળાવ બનાવ્યું.</p></div>"
+    }
+  ]
+}
