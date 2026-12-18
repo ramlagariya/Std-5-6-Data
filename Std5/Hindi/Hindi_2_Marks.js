@@ -665,3 +665,61 @@ var Std5_Hindi_2_Marks = {
     }
   ]
 }
+,
+"13": {
+  "chapterName": "પ્રકરણ 13",
+  "chapterTitle": "स्वच्छता (સ્વચ્છતા)",
+  "questionType": "બે ગુણના ટૂંક જવાબી પ્રશ્નો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "अजय के मोहल्ले में कूड़ेदान होने पर भी गंदगी क्यों थी?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> अजय के मोहल्ले में कूड़ेदान तो थे, पर लोग उनमें कूड़ा नहीं डालते थे। वे कूड़ा सड़क पर ही फेंक देते थे, इसलिए वहाँ गंदगी फैली रहती थी।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગંદકી = કચરાપેટીનો ઉપયોગ ન કરવો (कूड़ा + बाहर = गंदगी).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "बिलाल को अजय के मोहल्ले में जाते समय अपनी नाक पर रूमाल क्यों रखना पड़ा?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> अजय के मोहल्ले में जगह-जगह कूड़े के ढेर लगे थे और नालियों का गंदा पानी बाहर बह रहा था। इस गंदगी के कारण बहुत बदबू आ रही थी, इसलिए बिलाल को नाक पर रूमाल रखना पड़ा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: બદબૂ (બદબૂદાર હવા) થી બચવા રૂમાલ જરૂરી છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "गंदगी और बीमारी के बीच क्या संबंध है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> गंदगी और बीमारी का गहरा संबंध है। जहाँ गंदगी होती है, वहाँ मक्खियाँ और मच्छर पनपते हैं, जो बीमारियाँ फैलाते हैं। स्वच्छता रखने से बीमारियाँ दूर रहती हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ગંદકી = બીમારીનું ઘર (गंदगी लाती बीमारी, स्वच्छता भगाती बीमारी).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "अजय की माताजी ने बिलाल को क्या समझाया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> अजय की माताजी ने बिलाल से कहा कि बेटा, मोहल्ले में जो गंदगी फैली है, उसकी सफाई करना केवल नगर पालिका का ही काम नहीं है। हम नागरिकों को भी अपने आस-पास सफाई रखनी चाहिए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સફાઈ = નગરપાલિકા + નાગરિક (બંનેની ફરજ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "अध्यापक ने बच्चों को स्वच्छता के बारे में क्या बताया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> अध्यापक ने बच्चों को बताया कि स्वच्छता बहुत जरूरी है। 'स्वच्छता सेवा है' और जहाँ स्वच्छता होती है, वहाँ प्रभु का वास होता है। हमें अपने घर और मोहल्ले को साफ रखना चाहिए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: स्वच्छता = प्रभु का वास (ઈશ્વરનો નિવાસ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "रविवार के दिन बच्चों ने अजय के मोहल्ले में क्या-क्या किया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> रविवार को सब बच्चे अजय के मोहल्ले में इकट्ठा हुए। उन्होंने झाडू लगाकर सड़कें साफ कीं, नालियों की सफाई की और सारा कूड़ा उठाकर कूड़ेदान में डाला।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: રવિવાર = સફાઈ અભિયાન (झाडू + कूड़ेदान = साफ मोहल्ला).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "हमें कूड़ा हमेशा कूड़ेदान में ही क्यों डालना चाहिए?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> कूड़ा हमेशा कूड़ेदान में ही डालना चाहिए ताकि वह इधर-उधर न फैले। इससे मक्खियाँ नहीं भिनभिनाएँगी और रास्ते में गंदगी नहीं होगी, जिससे वातावरण शुद्ध रहेगा।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: કચરો પેટીમાં તો બીમારી ખેતીમાં (એટલે કે દૂર).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "नगर पालिका का काम क्या होता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> नगर पालिका का काम शहर की सड़कों, नालियों और मोहल्लों की सफाई करवाना है। वे कूड़ा इकट्ठा करने के लिए गाड़ियों और कूड़ेदानों की व्यवस्था भी करते हैं।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નગરપાલિકા = શહેરની સફાઈની વ્યવસ્થા.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "पाठ के आधार पर बताइए कि मोहल्ले में गंदगी के लिए कौन जिम्मेदार था?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> मोहल्ले में गंदगी के लिए वहाँ रहने वाले लोग जिम्मेदार थे, क्योंकि वे कूड़ेदान का उपयोग करने के बजाय कूड़ा सड़कों और नालियों में फेंक देते थे।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જવાબદાર = લાપરવાહ નાગરિકો.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "सफाई के बाद मोहल्ले के लोगों ने क्या महसूस किया?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> जब बच्चों ने मिलकर मोहल्ला साफ कर दिया, तब मोहल्ले के लोगों ने अपनी गलती महसूस की और बच्चों का उत्साह देखकर वे भी उनके साथ सफाई में शामिल हो गए।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જોશો તો જાણશો, કરશો તો શીખશો (બાળકોએ બદલાવ આણ્યો).</p></div>"
+    }
+  ]
+}
