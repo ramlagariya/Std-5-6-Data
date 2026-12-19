@@ -46,3 +46,61 @@ var Std5_Hindi_3_Marks = {
     }
   ]
 }
+,
+"2": {
+  "chapterName": "પ્રકરણ 2",
+  "chapterTitle": "गिनती (२१ से ५०)",
+  "questionType": "ત્રણ ગુણના મુદ્દાસર પ્રશ્નો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "નીચે આપેલા હિન્દી અંકોને શબ્દોમાં લખો: (૧) २९ (૨) ३૯ (૩) ४૯",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong></p><ul><li>(૧) २९ = <strong>उनतीस</strong></li><li>(૨) ३९ = <strong>उनतालीस</strong></li><li>(૩) ४૯ = <strong>उनचास</strong></li></ul><p>આ ત્રણેય અંકો તે પછી આવતી નવી દશકવાળી સંખ્યા (૩૦, ૪૦, ૫૦) થી એક ઓછી હોવાનું સૂચવે છે.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'उन' (ઉન) એટલે 'એક ઓછું'. 30 (तीस) થી એક ઓછું એટલે 'ઉન-તીસ' (29). આ રીતે 'ઉન' યાદ રાખો એટલે 9 વાળી બધી સંખ્યા આવડી જાય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "હિન્દી ગીનતીમાં ૨૧ થી ૨૫ સુધીના અંકોને અંકો અને શબ્દોમાં ક્રમબદ્ધ રીતે લખો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong></p><ul><li>२૧ = इक्कीस</li><li>२२ = बाईस</li><li>२३ = तेईस</li><li>२४ = चौबीस</li><li>२५ = पच्चीस</li></ul><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ૨૧ થી ૨૫ ના ઉચ્ચારણમાં પાછળ 'ઈસ' (ees) પ્રત્યય લાગે છે. જેમ કે: બાઈસ, તેઈસ, પચ્ચીસ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "નીચે આપેલા અંકોને હિન્દી શબ્દોમાં લખો: (૧) ४૧ (૨) ४૨ (૩) ४૩",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong></p><ul><li>(૧) ४१ = <strong>इकतालीस</strong></li><li>(૨) ४२ = <strong>बयालीस</strong></li><li>(૩) ४३ = <strong>तैंतालीस</strong></li></ul><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ૪૧ થી ૪૮ સુધીના અંકોમાં પાછળ 'લીસ' (lees) શબ્દ આવે છે. આ 'લ' વાળો ઉચ્ચાર તેને ૩૧-૩૮ (તીસ) થી અલગ પાડે છે.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "'ચોવીસ', 'ચોંત્રીસ' અને 'ચુંમાલીસ' ને હિન્દી અંકો અને શબ્દોમાં કઈ રીતે લખાય?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong></p><ul><li>ચોવીસ = <strong>२४ (चौबीस)</strong></li><li>ચોંત્રીસ = <strong>३४ (चौंतीस)</strong></li><li>ચુંમાલીસ = <strong>४४ (चवालीस)</strong></li></ul><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: યાદ રાખો, '૪' ના આંકડામાં હંમેશા 'ચૌ' અથવા 'ચ' થી શરૂઆત થાય છે (चौबीस, चौंतीस, चवालीस).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "હિન્દી ગીનતીમાં ૩૧ થી ૩૫ ને શબ્દોમાં લખો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong></p><ul><li>३१ = इकतीस</li><li>३२ = बत्तीस</li><li>३३ = तैंतीस</li><li>३४ = चौंतीस</li><li>३૫ = पैंतीस</li></ul><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ૩૧ થી ૩૮ માં અંતમાં 'તીસ' (tees) સાંભળવા મળશે. ૩૨ (બत्तीस) અને ૩૩ (તૈંતીસ) માં ખાસ ધ્યાન રાખવું!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "નીચેના અંકોમાં કયો અંક 'નવ' (૯) સાથે જોડાયેલો છે તે ઓળખી શબ્દોમાં લખો: ૨૯, ૩૮, ૪૯.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong></p><ul><li>૨૯ - હા, તેમાં ૯ છે. શબ્દોમાં: <strong>उनतीस</strong></li><li>૩૮ - ના, તેમાં ૮ છે.</li><li>૪૯ - હા, તેમાં ૯ છે. શબ્દોમાં: <strong>उनचास</strong></li></ul><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: નવડાવાળી લાઈન હંમેશા 'ઉ' (U) થી શરૂ થાય છે. જેમ કે उनतीस, उनतालीस, उनचास.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "હિન્દી અંકો ૨૭, ૩૭ અને ૪૭ ને શબ્દોમાં લખો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong></p><ul><li>२७ = <strong>सत्ताईस</strong></li><li>३७ = <strong>सैंतीस</strong></li><li>४७ = <strong>सैंतालीस</strong></li></ul><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: જેની પાછળ '૭' (સાત) હોય તેના હિન્દી શબ્દની શરૂઆત 'સ' (S) થી થાય છે. (સત્તાઈસ, સૈંતીસ, સૈંતાલીસ).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "અંકોમાં લખો: (૧) છબ્બીસ (૨) છત્તીસ (૩) છિયાલીસ",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong></p><ul><li>(૧) છબ્બીસ = <strong>२६</strong></li><li>(૨) છત્તીસ = <strong>३६</strong></li><li>(૩) છિયાલીસ = <strong>४६</strong></li></ul><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: 'છ' થી શરૂ થતા શબ્દો એટલે પાછળ ૬ (છ) વાળો અંક જ હોય!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 9",
+      "question": "૪૬ થી ૫૦ સુધીની ગીનતી શબ્દોમાં લખો.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong></p><ul><li>४६ = छियालीस</li><li>४७ = सैंतालीस</li><li>४८ = अड़तालीस</li><li>४९ = उनचास</li><li>५० = पचास</li></ul><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ૫૦ ને હિન્દીમાં 'પચાસ' કહેવાય. ક્રિકેટની હાફ સેન્ચુરી એટલે પચાસ!</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 10",
+      "question": "નીચેના ગુજરાતી અંકોને હિન્દી અંકોમાં લખવાની પ્રેક્ટિસ કરો: ૨૨, ૩૩, ૪૪, ૫૦.",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong></p><ul><li>૨૨ = <strong>२२</strong></li><li>૩૩ = <strong>३३</strong></li><li>૪૪ = <strong>४४</strong></li><li>૫૦ = <strong>५०</strong></li></ul><p>નોંધ: હિન્દીમાં ૨, ૩ અને ૫ લખતી વખતે ખાસ વળાંકનું ધ્યાન રાખવું.</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: હિન્દીનો ૨ એ ગુજરાતી જેવો જ છે, પણ ૫ (પાંચ) એ ઉંધા 'પ' જેવો દેખાય છે, તે ખાસ યાદ રાખવું!</p></div>"
+    }
+  ]
+}
