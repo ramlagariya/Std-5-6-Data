@@ -829,3 +829,51 @@ var Std5_Hindi_2_Marks = {
     }
   ]
 }
+,
+"16": {
+  "chapterName": "પ્રકરણ 16",
+  "chapterTitle": "पहेलियाँ (પહેલિયાં)",
+  "questionType": "બે ગુણના ટૂંક જવાબી પ્રશ્નો",
+  "qa_list": [
+    {
+      "questionNumber": "પ્રશ્ન 1",
+      "question": "पहेली के आधार पर फल (पपीता) की क्या विशेषताएँ बताई गई हैं?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> पहेली के अनुसार, वह फल बाहर से हरा और अंदर से लाल होता है। उसके पेट में छोटे-छोटे काले दाने (बीज) होते हैं। यह फल सेहत के लिए बहुत अच्छा होता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પપૈયું = બહાર હરું + અંદર લાલ + કાળા બીજ (દાણા).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 2",
+      "question": "पेड़ (वृक्ष) के बारे में दी गई पहेली का भाव स्पष्ट कीजिए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> पेड़ के बारे में कहा गया है कि वह धरती पर उगता है। उसकी जड़ें ज़मीन में दबी होती हैं, जिन्हें उसके 'पैर' कहा गया है, लेकिन वह चल नहीं सकता। वह बिना हाथ के सबको फल और छाया देता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઝાડ (પેડ) = જમીનમાં પગ (જડ) + ફળની ભેટ + નો ચાલવું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 3",
+      "question": "जल (पानी) की पहेली के माध्यम से उसका महत्त्व बताइए।",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> पानी के बिना कोई भी जीवित नहीं रह सकता। पहेली के अनुसार, पानी का कोई निश्चित आकार नहीं होता; उसे जिस बर्तन में डालो वह वैसा ही रूप ले लेता है। वह सबका प्यास बुझाता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પાણી = જેવો ઘાટ (વાસણ મુજબ) + જીવનનો આધાર.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 4",
+      "question": "घड़ी (Watch) के बारे में पहेली क्या कहती है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> घड़ी हमेशा 'टिक-टिक' करती रहती है। उसके हाथ (सुइयाँ) होते हैं पर वह कभी थकती नहीं है। वह हमें समय का पालन करने की और हमेशा आगे बढ़ने की सीख देती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ઘડિયાળ = ટિક-ટિક અવાજ + સમયની પાબંદી.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 5",
+      "question": "चिट्ठी (पत्र) के बारे में कौन-सी रोचक बात पहेली में बताई गई है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> पहेली में कहा गया है कि चिट्ठी के पास पंख नहीं होते, फिर भी वह उड़कर दूर-दूर तक जाती है। इसके पास मुँह नहीं होता, फिर भी यह बोलकर सबका संदेश सुनाती है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: ચિઠ્ઠી = પાંખ વગર ઉડવું + મોઢા વગર બોલવું (વાંચવું).</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 6",
+      "question": "पहेलियाँ पूछने से विद्यार्थियों को क्या लाभ होता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> पहेलियाँ पूछने से विद्यार्थियों की विचार करने की शक्ति (Thinking Power) और तर्कशक्ति का विकास होता है। इससे मनोरंजन के साथ-साथ ज्ञान भी बढ़ता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પહેલીયાં = દિમાગની કસરત + મનોરંજન.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 7",
+      "question": "पहेली के अनुसार सूरज (Sun) की क्या विशेषता है?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> सूरज सुबह होते ही आकाश में आ जाता है और पूरी दुनिया को रोशनी से भर देता है। शाम ढलते ही वह छिप जाता है। वह समय का पाबंद है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: સૂરજ = સવારે ઉદય + સાંજે અસ્ત + દુનિયામાં અજવાળું.</p></div>"
+    },
+    {
+      "questionNumber": "પ્રશ્ન 8",
+      "question": "ऐसी कौन-सी चीज़ है जो 'धूप में पैदा होती है पर छाया में मुरझा जाती है'?",
+      "answer": "<div style='background-color:#f0f8ff; padding:15px; border-left:5px solid #16a085; border-radius:8px;'><p><strong>ઉકેલ/જવાબ:</strong> वह चीज़ 'पसीना' (Sweat) है। जब हम धूप में काम करते हैं तो शरीर से पसीना निकलता है, लेकिन जैसे ही हम छाया में बैठते हैं, पसीना सूख (मुरझा) जाता है।</p><hr><p style='color:#d32f2f; font-weight:bold;'>💡 નિતેશ સરની શોર્ટકટ ટ્રીક: પસીનો = તડકામાં જન્મ + છાંયડામાં ગાયબ.</p></div>"
+    }
+  ]
+}
